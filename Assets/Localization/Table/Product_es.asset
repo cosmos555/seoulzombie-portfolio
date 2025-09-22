@@ -1,0 +1,443 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Product_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: a355a82ba65c8734bb7e8424f92fb356, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 24656868671197184
+    m_Localized: "Conjunto de aspecto del A\xF1o del drag\xF3n azul"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23269703437488128
+    m_Localized: Paquete de dinero de la suerte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16717156352
+    m_Localized: 1000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182349759582208
+    m_Localized: 18.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182435612790784
+    m_Localized: 66.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182490512035840
+    m_Localized: 250.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182689338822656
+    m_Localized: 1.000.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1531241915191296
+    m_Localized: 4000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1531321921540096
+    m_Localized: Paquete de apoyo de nueva cuenta (Limitado)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1538338291683328
+    m_Localized: "Paquete de invocaci\xF3n de equipo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1538361125474304
+    m_Localized: "Paquete de invocaci\xF3n de habilidades"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1540493790646272
+    m_Localized: Evento de apoyo de armas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1540516532162560
+    m_Localized: Evento de apoyo de armaduras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1540535272312832
+    m_Localized: Evento de apoyo de nueva cuenta (Arma)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3354362150359040
+    m_Localized: Paquete para quitar anuncios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3659688162594816
+    m_Localized: 1000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3739548637696000
+    m_Localized: 100.000 oro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746274367737856
+    m_Localized: "Ticket de misi\xF3n de Patrulla nocturna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746561086164992
+    m_Localized: "Ticket de misi\xF3n de Defensa nocturna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746651565690880
+    m_Localized: "Ticket de misi\xF3n de Miner\xEDa nocturna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746724005515264
+    m_Localized: "Ticket de Incursi\xF3n de mundo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3765029789470720
+    m_Localized: Parte de arma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3765051536936960
+    m_Localized: Parte de armadura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3766067980374016
+    m_Localized: Dado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3773216034885632
+    m_Localized: Evento de apoyo de nueva cuenta (Armadura)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3777509274128384
+    m_Localized: "Ficha de invocaci\xF3n de equipo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3777533638840320
+    m_Localized: "Ficha de invocaci\xF3n de habilidades"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4368890954747904
+    m_Localized: Conjunto de Traje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4375263725719552
+    m_Localized: Conjunto de Sudadera con capucha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4375288115597312
+    m_Localized: Conjunto de Uniforme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445784475668480
+    m_Localized: Conjunto de aspecto de Nobleza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445824422219776
+    m_Localized: Conjunto de aspecto Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253005772427264
+    m_Localized: Pase de nivel 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253044922060800
+    m_Localized: Pase de fase 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253050592759808
+    m_Localized: Pase de nivel de habilidades acumuladas 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253056972296192
+    m_Localized: Pase de nivel 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253068775067648
+    m_Localized: Pase de fase 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253075125243904
+    m_Localized: Pase de nivel de habilidades acumuladas 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253081332813824
+    m_Localized: Pase de nivel 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253087645241344
+    m_Localized: Pase de fase 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253097149534208
+    m_Localized: Pase de nivel de habilidades acumuladas 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253104523120640
+    m_Localized: Pase de nivel 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253126576771072
+    m_Localized: Pase de fase 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253134281707520
+    m_Localized: Pase de nivel de habilidades acumuladas 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253139457478656
+    m_Localized: Pase de nivel 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253143735668736
+    m_Localized: Pase de fase 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253148508786688
+    m_Localized: Pase de nivel de habilidades acumuladas 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9903545615355904
+    m_Localized: 2000 diamantes (Gratis)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10710782084616192
+    m_Localized: 1000 diamantes (Evento)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10714344684490752
+    m_Localized: 500 partes de arma (Evento)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10714346748088320
+    m_Localized: 2000 partes de armadura (Evento)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10714350988529664
+    m_Localized: "Ficha de invocaci\xF3n de equipo (Evento)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10714549177782272
+    m_Localized: "Ficha de invocaci\xF3n de habilidades (Evento)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10715674924781568
+    m_Localized: Conjunto de aspecto de Halloween (Evento)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722317796347904
+    m_Localized: 100 tickets de evento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10771362128564224
+    m_Localized: 4000 diamantes (Apoyo diario)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10771524779479040
+    m_Localized: 4000 diamantes (Apoyo de tarde)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881676429987840
+    m_Localized: 1000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881707664969728
+    m_Localized: 4000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881713746710528
+    m_Localized: 18.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881718813429760
+    m_Localized: 66.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881723221643264
+    m_Localized: 250.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881729919946752
+    m_Localized: 1.000.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13085788861075456
+    m_Localized: 10.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13085838894927872
+    m_Localized: 20.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13085889646006272
+    m_Localized: 30.000 diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16852879128891392
+    m_Localized: 250.000 diamantes (Precio especial)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17630277063643136
+    m_Localized: Conjunto de aspecto Cabeza de conejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19398241295241216
+    m_Localized: Paquete de Nadar en oro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19398330923323392
+    m_Localized: Paquete de mejora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19398351458635776
+    m_Localized: "Paquete de mejora pr\xE9mium"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625699344879616
+    m_Localized: "Paquete de invocaci\xF3n de equipo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625748653117440
+    m_Localized: "Paquete de invocaci\xF3n de habilidades"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19628603946536960
+    m_Localized: Conjunto de aspecto de Halloween
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404386554155008
+    m_Localized: "Recompensa de \xE9xito en Incursi\xF3n (1\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404440702619648
+    m_Localized: "Recompensa de \xE9xito en Incursi\xF3n (2\xBA y 3\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404512945311744
+    m_Localized: "Recompensa de \xE9xito en Incursi\xF3n (4\xBA a 10\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404579647328256
+    m_Localized: "Recompensa de \xE9xito en Incursi\xF3n (11\xBA a 1000\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256435687919616
+    m_Localized: 1000 dados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256596099076096
+    m_Localized: "Arma T\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256629217300480
+    m_Localized: "Casco T\xE9cnico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256645122101248
+    m_Localized: "Parte superior T\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256650763440128
+    m_Localized: "Parte inferior T\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256660624248832
+    m_Localized: "Zapatos T\xE9cnicos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268419112243200
+    m_Localized: "Ficha de invocaci\xF3n de equipo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268445100150784
+    m_Localized: "Ficha de invocaci\xF3n de habilidades"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268460296114176
+    m_Localized: Paquete de ticket diario
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268521100939264
+    m_Localized: Paquete de valor diario
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35516574948102144
+    m_Localized: Paquete de valor semanal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37101733006774272
+    m_Localized: Ticket de arena
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37106937701830656
+    m_Localized: Paquete de ticket diario
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296441381326848
+    m_Localized: "Recompensa de Arena (1\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296637095940096
+    m_Localized: "Recompensa de Arena (2\xBA y 3\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296652845551616
+    m_Localized: "Recompensa de Arena (4\xBA a 10\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296776300695552
+    m_Localized: "Recompensa de Arena (11\xBA a 100\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296801713983488
+    m_Localized: "Recompensa de Arena (101\xBA a 1000\xBA puesto)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752778464661504
+    m_Localized: 1000 diamantes (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752810043576320
+    m_Localized: 4000 diamantes (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752816100151296
+    m_Localized: 18.000 diamantes (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752821221396480
+    m_Localized: 660.00 diamantes (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752829731639296
+    m_Localized: 250.000 diamantes (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752878272319488
+    m_Localized: 1.000.000 diamantes (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38477102058278912
+    m_Localized: Paquete limitado de nueva cuenta (Arma)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38477125101785088
+    m_Localized: Paquete limitado de nueva cuenta (Armadura)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38477132613783552
+    m_Localized: Paquete limitado de nueva cuenta (Recurso)
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

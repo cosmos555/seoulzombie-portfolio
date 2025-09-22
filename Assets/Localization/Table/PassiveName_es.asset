@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: PassiveName_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 640e3cc4d8acd49489badb0d1008d187, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8529756160
+    m_Localized: Mejorar aguante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52964212736
+    m_Localized: "Mejorar m\xFAsculos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59742208000
+    m_Localized: Entrenamiento con armas de fuego
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66306293760
+    m_Localized: "Mejorar tecnolog\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72039907328
+    m_Localized: Nuevo material
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81409982464
+    m_Localized: Asistencia de ataque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89442074624
+    m_Localized: Modificar cargador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97599995904
+    m_Localized: Mejorar ADN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105208463360
+    m_Localized: "Tecnolog\xEDa de brazo rob\xF3tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111093071872
+    m_Localized: Droga potenciadora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121503334400
+    m_Localized: "Anatom\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132421107712
+    m_Localized: "Entrenamiento de concentraci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140201541632
+    m_Localized: Habilidad de combate cuerpo a cuerpo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 148137164800
+    m_Localized: Entrenamiento militar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155154235392
+    m_Localized: Maximizar dispositivo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460857838145536
+    m_Localized: "Mejorar CR\xCDT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460859050299392
+    m_Localized: Mejorar ATQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460860140818432
+    m_Localized: "Motivaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460861092925440
+    m_Localized: "Reciclar energ\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460864326733824
+    m_Localized: Modificar arma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467631546830848
+    m_Localized: "Meditaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467633245523968
+    m_Localized: "Arma el\xE9ctrica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467634973577216
+    m_Localized: "Influencia ps\xEDquica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469838195331072
+    m_Localized: Absorber vitalidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469839256489984
+    m_Localized: "Modificaci\xF3n detallada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469840485421056
+    m_Localized: "Control el\xE9ctrico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469841743712256
+    m_Localized: Implante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489665387565056
+    m_Localized: "Mejorar m\xFAsculos +"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489666381615104
+    m_Localized: "Mejorar CR\xCDT +"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489667484717056
+    m_Localized: "Arma el\xE9ctrica +"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489668592013312
+    m_Localized: Maximizar dispositivo +
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495770926845952
+    m_Localized: "Mejorar psi\xF3nicos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495771916701696
+    m_Localized: Fibra especial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495772906557440
+    m_Localized: Mejorar PS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498160539275264
+    m_Localized: Entrenamiento espiritual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498161378136064
+    m_Localized: "Evoluci\xF3n tecnol\xF3gica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498162376380416
+    m_Localized: Muertes innumerables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498163315904512
+    m_Localized: "Cubo extra\xF1o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498164419006464
+    m_Localized: "Tecnolog\xEDa de disformidad"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

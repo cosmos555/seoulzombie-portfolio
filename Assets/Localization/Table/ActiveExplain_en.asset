@@ -1,0 +1,276 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ActiveExplain_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: f0c863817e5bfde4aa016918cc819a37, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 0
+  m_TableData:
+  - m_Id: 8680751104
+    m_Localized: Attack faster for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947008
+    m_Localized: Increase DEF for {condition[0].lifeTime}s
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947009
+    m_Localized: Increase CRIT Rate for {condition[0].lifeTime}s
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947010
+    m_Localized: Recover for {condition[0].lifeTime}s
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947011
+    m_Localized: Increase ASPD for {condition[0].lifeTime}s
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947012
+    m_Localized: Deal {result} DMG by pushing away nearby enemies.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947013
+    m_Localized: Quickly move behind the target, dealing {result} DMG. If the target
+      is killed by this, cooldown is reduced to 0.5s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947014
+    m_Localized: Throw {count} EMP Grenade(s) that deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947015
+    m_Localized: 'Call a military drone to help in battle. Drone ATK: {result}.'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947016
+    m_Localized: Throw {count} blitz bomb(s) that deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947017
+    m_Localized: Change to Stopping Power Round for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947018
+    m_Localized: Change to Piercing Round for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947019
+    m_Localized: Immediately recover by {result}.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947020
+    m_Localized: Grant Tranquilizer Effect for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947021
+    m_Localized: Snipe the target and deal {result} DMG {count} time(s).
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947022
+    m_Localized: Request support fire to the front, dealing {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947023
+    m_Localized: Use an Automatic Shotgun that deals {result} DMG for {usingTime}s
+      {count} time(s).
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947024
+    m_Localized: Change to Incendiary Bomb for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947025
+    m_Localized: Release electricity in {count} direction(s) and deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947026
+    m_Localized: 'Set up turrets to help the battle. Turret ATK: {result}.'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947027
+    m_Localized: Deal {result} DMG every 0.25s to nearby enemies for {usingTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 33792859947028
+    m_Localized: Use a mini-gun that deals {result} DMG for {usingTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 12701712480059392
+    m_Localized: Grant Adrenalin Effect for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 14144688075210752
+    m_Localized: Place a bomb that distracts the enemy for 5s. Deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 14888090370736128
+    m_Localized: Charge the enemy {count} time(s) to deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 15250791236272128
+    m_Localized: Use a mini-gun that deals {result} DMG and inflict Burn for {usingTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 15577711828172800
+    m_Localized: Increase CRIT DMG for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 16969431375577088
+    m_Localized: Call in a helicopter to fire a missile bombardment that deals {result}
+      DMG within the range.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 17014256053420032
+    m_Localized: Increase ATK for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 17047914554490880
+    m_Localized: Increase ATK of summoned items for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 17059861937160192
+    m_Localized: Initiate Burst Fire for {usingTime}s to deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 17335476678459392
+    m_Localized: Initiate Tactical Fire for {usingTime}s to deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 17414483558170624
+    m_Localized: Shoot a spiral Sword Qi that quickly deals {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 17414754837364736
+    m_Localized: Use a rocket that deals {result} DMG for {usingTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 19202828860817408
+    m_Localized: 'Call a robot to aid in battle. Robot ATK: {result}.'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 19609452695945216
+    m_Localized: Use a satellite to fire a Blaster forward to deal {result} DMG every
+      0.1s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 93231496880046080
+    m_Localized: Shoot in Rapid Fire Mode for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 100393629782872064
+    m_Localized: Immediately recover {count} SP.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 106126316862672896
+    m_Localized: Discharge electricity forward to deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 106184642728267776
+    m_Localized: Throw {count} fireball(s) that deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 121134879972495360
+    m_Localized: Grant Revenge Effect for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 121134919717720064
+    m_Localized: Use a power saw that deals {result} DMG for {usingTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 125832633097359360
+    m_Localized: Throw {count} knives that quickly deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 128028968726794240
+    m_Localized: Throw {count} shuriken(s) that bounce 3 times to quickly deal {result}
+      DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 128029002499330048
+    m_Localized: 'Fire {count} electric ball(s) that remain for 5s and deal {result}
+      DMG. The electric ball bounces towards nearest enemy after hitting the first
+      target. '
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 128029012079120384
+    m_Localized: Reload faster for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 128029015812050944
+    m_Localized: Create {count} sword(s) that spin around the caster for 10 secs
+      at rapid speed to deal {result} DMG.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 133964450849591296
+    m_Localized: Grant Overcharge Effect for {condition[0].lifeTime}s.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 0
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00c069050200000014c06903bc1e000013c06903bc1e000012c06903bc1e000011c06903bc1e000010c06903bc1e00000fc06903bc1e00000ec06903bc1e00000dc06903bc1e00000cc06903bc1e00000bc06903bc1e00000ac06903bc1e000009c06903bc1e000008c06903bc1e000007c06903bc1e000006c06903bc1e000005c06903bc1e000004c06903bc1e000003c06903bc1e000002c06903bc1e000001c06903bc1e000000c06903bc1e000000c069e423202d0000802ed4844032000080eea9a3e4340000802e8a832e36000080eeabd857370000802ea19b493c0000802e3060723c0000802eebfc903c000080aea2da9b3c0000806e3186963d0000806e6a61de3d000080ee93a0de3d000080ee00df38440000802e7eb1aa450000c0696d8d394b010090eb7079ab64010090eba95209790100906bb65e3e79010090ab12885bae010090ab53915bae010090ebf41c0cbf010090eb31abd9c6010090eb0eb3d9c6010090eb49b5d9c60100906b28b6d9c60100906b51f5efdb01

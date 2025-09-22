@@ -1,0 +1,343 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MapGroupName_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: f2d930d4fb8180643987b649a99122b8, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1293018578944
+    m_Localized: empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161856
+    m_Localized: Gwanghwamun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161857
+    m_Localized: School
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161858
+    m_Localized: City Hall Square
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161859
+    m_Localized: Dongmyo Market
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161860
+    m_Localized: Hangang Park
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161861
+    m_Localized: Cruise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161862
+    m_Localized: Overpass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161863
+    m_Localized: Teheran-ro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161864
+    m_Localized: Office
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161865
+    m_Localized: Underground Parking Lot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161866
+    m_Localized: Subway Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161867
+    m_Localized: Underground Waterways
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161868
+    m_Localized: Train
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161869
+    m_Localized: Freeway
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161870
+    m_Localized: Airport
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1293031161871
+    m_Localized: Aircraft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24311942968410112
+    m_Localized: Bukhansan Mountain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32606479000174592
+    m_Localized: Itaewon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32606492057042944
+    m_Localized: Seogyo-dong
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120784729311776768
+    m_Localized: Nakdonggang Estuary Bank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120784920546873344
+    m_Localized: Gaya-daero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120784985566973952
+    m_Localized: Busan Citizens Park
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785056614289408
+    m_Localized: "Sajik Baseball Stadium \u2160"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785111970713600
+    m_Localized: "Sajik Baseball Stadium \u2161"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785165242568704
+    m_Localized: Busan National University
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785211790954496
+    m_Localized: "Haeundae \u2160"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785237606895616
+    m_Localized: "Haeundae \u2161"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785257416593408
+    m_Localized: Namcheon-dong
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785285103194112
+    m_Localized: Busan Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785332381388800
+    m_Localized: Gwanganli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785357589155840
+    m_Localized: "Bexco \u2160"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785384751468544
+    m_Localized: "Bexco \u2161"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120785441294880768
+    m_Localized: Busan Port
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120793856968724480
+    m_Localized: Minato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116387072279547904
+    m_Localized: Daejeon Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949376
+    m_Localized: Daejeon Station Shopping Mall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949377
+    m_Localized: Daejeoncheon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949378
+    m_Localized: Hanbat Sports Complex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949379
+    m_Localized: Arts Center
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949380
+    m_Localized: Daejeon Expo Civic Plaza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949381
+    m_Localized: O-World
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949382
+    m_Localized: KAIST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949383
+    m_Localized: Gung-dong Rodeo Street
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949384
+    m_Localized: Government Office
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949385
+    m_Localized: Business Complex
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949386
+    m_Localized: Hwawon Recreation Area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949387
+    m_Localized: Samunjin Tavern Village
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949388
+    m_Localized: Apsan Cable Car
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949389
+    m_Localized: Yeungnam University Hospital
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949390
+    m_Localized: Daemyung Performing Arts Street
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949391
+    m_Localized: E-World
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949392
+    m_Localized: Dongseong-ro Rodeo Street
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949393
+    m_Localized: Bongsan-dong Gallery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949394
+    m_Localized: Suseong Lake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949395
+    m_Localized: Asakusa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949396
+    m_Localized: Ueno Park
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949397
+    m_Localized: Tokyo Central District
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949398
+    m_Localized: Akihabara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949399
+    m_Localized: Odaiba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949400
+    m_Localized: Ginza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949401
+    m_Localized: JR Platform
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949402
+    m_Localized: JR Train
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116388819806949403
+    m_Localized: Kinkaku-ji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120784571496894464
+    m_Localized: MOCA Busan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158735480528801792
+    m_Localized: Tokyo Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158736624785264640
+    m_Localized: Kyoto Station
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158737356221550592
+    m_Localized: Aircraft Cargo Room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158737657334829056
+    m_Localized: Kansai International Airport
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738065444802560
+    m_Localized: Shinjuku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738089146814464
+    m_Localized: "Shin-\u014Ckubo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738115830976512
+    m_Localized: Shibuya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738139499433984
+    m_Localized: Makuhari Messe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738166087127040
+    m_Localized: Dotonbori
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738280809730048
+    m_Localized: Osaka Castle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738303882596352
+    m_Localized: Tempozan Giant Ferris Wheel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738338179420160
+    m_Localized: USJ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738398174744576
+    m_Localized: Kuromon Market
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738434132512768
+    m_Localized: Golden Gate Bridge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158738521793466368
+    m_Localized: Ferry Building
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

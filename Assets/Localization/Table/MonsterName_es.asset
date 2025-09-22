@@ -1,0 +1,435 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MonsterName_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: ea6f025ce4bf94f41ab8f1fd316b47b4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4317435035648
+    m_Localized: Zombi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035649
+    m_Localized: Zombi gordo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035650
+    m_Localized: Zombi anciano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035651
+    m_Localized: Zombi oficinista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035652
+    m_Localized: Zombi de tiempo parcial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035653
+    m_Localized: Zombi musculoso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035654
+    m_Localized: "Zombi con bate de b\xE9isbol"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035655
+    m_Localized: "Zombi con sierra mec\xE1nica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035656
+    m_Localized: "Esp\xE9cimen de lobo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035657
+    m_Localized: Sabueso zombi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035658
+    m_Localized: Verdugo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035659
+    m_Localized: Zombi desempleado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035660
+    m_Localized: "Esp\xE9cimen de bestia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035661
+    m_Localized: "Esp\xE9cimen fallido"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035662
+    m_Localized: "Puercoesp\xEDn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035663
+    m_Localized: Supurador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035664
+    m_Localized: Zombi de ciudad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035665
+    m_Localized: Una mano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035666
+    m_Localized: Roca roja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035667
+    m_Localized: Roca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035668
+    m_Localized: Gladiador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035669
+    m_Localized: Prisionero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035670
+    m_Localized: "Esp\xE9cimen de ala injertada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035671
+    m_Localized: "Esp\xE9cimen injertado exitoso"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035672
+    m_Localized: "Esp\xE9cimen injertado fallido"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035673
+    m_Localized: Cuerpo caliente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035674
+    m_Localized: Barricada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035675
+    m_Localized: "Esp\xE9cimen de zombi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035676
+    m_Localized: Oso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035677
+    m_Localized: "Esp\xE9cimen de insecto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035678
+    m_Localized: Zombi mayordomo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035679
+    m_Localized: Zombi ciudadano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035680
+    m_Localized: Zombi doctor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035681
+    m_Localized: "Fan\xE1tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035682
+    m_Localized: "Esp\xE9cimen fan\xE1tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035683
+    m_Localized: "Esp\xE9cimen desagradable"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035684
+    m_Localized: Goblin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035685
+    m_Localized: Hobgoblin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035686
+    m_Localized: Caballero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035687
+    m_Localized: Dama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035688
+    m_Localized: Doncella
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035689
+    m_Localized: Zombi empleado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035690
+    m_Localized: "Zombi polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035691
+    m_Localized: Zombi militar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035692
+    m_Localized: Zombi estudiante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035693
+    m_Localized: Enterrador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48981318057037824
+    m_Localized: Jason
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48982909325643776
+    m_Localized: Veta de mineral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83408822595194880
+    m_Localized: Doctor Z
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83414053538205696
+    m_Localized: "Abominaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419226239111168
+    m_Localized: Carnicero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419314378215424
+    m_Localized: Castigador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419335035162624
+    m_Localized: "\xC1ngel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419353565597696
+    m_Localized: "Guardi\xE1n del infierno"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83420107793731584
+    m_Localized: "Calabac\xEDn maldito"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83420683835248640
+    m_Localized: Gente pez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83421357142675456
+    m_Localized: Monstruo de la gente pez
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83421920647417856
+    m_Localized: "Zombi hu\xE9sped"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83423309679267840
+    m_Localized: Zombi en kimono
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83425228065837056
+    m_Localized: Liche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83426303183392768
+    m_Localized: Guerrero orco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83426902176141312
+    m_Localized: Conjurador orco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83427409326215168
+    m_Localized: Arquero orco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83429648417656832
+    m_Localized: "Centuri\xF3n orco"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83430606795149312
+    m_Localized: Enfermera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83431359156817920
+    m_Localized: Oni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83431814045863936
+    m_Localized: Zombi otaku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83432113351397376
+    m_Localized: Segador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83674664687865856
+    m_Localized: Arquero esqueleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83679022620053504
+    m_Localized: Rey esqueleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83679749610377216
+    m_Localized: Guardia esqueleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83680305984802816
+    m_Localized: Soldado esqueleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83681773945065472
+    m_Localized: "Ara\xF1a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83705949523251200
+    m_Localized: "Esp\xEDritu arb\xF3reo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83706360233693184
+    m_Localized: "Guerrero fan\xE1tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83707122791714816
+    m_Localized: "Esp\xE9cimen de murci\xE9lago"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83708083635458048
+    m_Localized: Jiangshi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83708167697698816
+    m_Localized: Seguidor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83708723321344000
+    m_Localized: Zombi bruja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83711495945031680
+    m_Localized: Cthulhi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83712627421450240
+    m_Localized: Cthulhu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83723695996768256
+    m_Localized: Seta maldita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83725102799884288
+    m_Localized: Zorro de nueve colas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83725433562697728
+    m_Localized: Zorro de una cola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83735841438666752
+    m_Localized: "Esp\xE9cimen de avispa gigante"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83736617330380800
+    m_Localized: Horus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83737423286865920
+    m_Localized: Zombi enfermera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83738248709115904
+    m_Localized: "Grupo de m\xE1quinas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83738757209755648
+    m_Localized: "M\xE1quina infectada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83739299436793856
+    m_Localized: Momia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83740600748969984
+    m_Localized: Quimera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83741239151398912
+    m_Localized: "Esp\xE9cimen m\xEDtico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83741599400169472
+    m_Localized: Quetzacoatl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83743349091831808
+    m_Localized: Dullahan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83743695532953600
+    m_Localized: Esqueleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83744343011856384
+    m_Localized: Soldado de Terracota
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83745012707987456
+    m_Localized: "Esp\xE9cimen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83745434512363520
+    m_Localized: Vampiro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83747026707910656
+    m_Localized: "Lic\xE1ntropo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83747542099791872
+    m_Localized: "Obispo fan\xE1tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83748088349167616
+    m_Localized: Bicho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83748490159296512
+    m_Localized: Lobo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83754583128248320
+    m_Localized: "Erzs\xE9bet"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ConditionExplain_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 5939f1d8b27b30a4c8e0f97ed7e1d4b1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7586037760
+    m_Localized: Long-range attack becomes possible.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2273256783872
+    m_Localized: Fire bullets that pierce enemies.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2526311727104
+    m_Localized: Summoned item.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2637016186880
+    m_Localized: Faint while taking DMG.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2800568877056
+    m_Localized: Fire bullets that push the enemies away.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2973340647424
+    m_Localized: Faint.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3188156121088
+    m_Localized: Fire bullets that inflict Burn.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55318653874966528
+    m_Localized: Provoke the enemy and increase their speed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93120908896092160
+    m_Localized: Burst fire with a rifle. (Affected by ASPD.)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127881918156607488
+    m_Localized: Increase the reload speed.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

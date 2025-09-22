@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "XXXXXX",
+    "project_id": "seoulzombie-portfolio-demo",
+    "storage_bucket": "seoulzombie-portfolio-demo.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:XXXXXX:ios:PORTFOLIO-DEMO-APP-ID",
+        "android_client_info": {
+          "package_name": "com.ziplab.seoulzombie.portfolio"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSy-PORTFOLIO-DEMO-API-KEY-PLACEHOLDER"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

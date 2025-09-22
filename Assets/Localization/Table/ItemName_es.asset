@@ -1,0 +1,1107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ItemName_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: bfd0cb87d7e78e7408f9fabeb9702254, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 156738858970222592
+    m_Localized: "Peinado b\xE1sico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 157471950143983616
+    m_Localized: "Arma del A\xF1o del drag\xF3n azul"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 157471951842676736
+    m_Localized: "Sombrero del A\xF1o del drag\xF3n azul"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 157471953147105280
+    m_Localized: "Parte superior del A\xF1o del drag\xF3n azul"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 157471954325704704
+    m_Localized: "Parte inferior del A\xF1o del drag\xF3n azul"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 157471955927928832
+    m_Localized: "Zapatos del A\xF1o del drag\xF3n azul"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17073553408
+    m_Localized: Camiseta usada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119334879232
+    m_Localized: Sudadera con capucha usada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 307793346560
+    m_Localized: Chaqueta de cuero usada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 604599074816
+    m_Localized: "Camiseta de algod\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720512
+    m_Localized: Chaqueta de traje antigua
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720513
+    m_Localized: Parte superior de Uniforme de trabajo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720514
+    m_Localized: Camiseta verde militar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720515
+    m_Localized: Camisa usada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720516
+    m_Localized: Sudadera con capucha simple
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720517
+    m_Localized: "Chaqueta de cuero sint\xE9tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720518
+    m_Localized: Camisa de Golf usada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720519
+    m_Localized: Chaqueta de traje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720520
+    m_Localized: "Parte superior de Uniforme de polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720521
+    m_Localized: Parte superior de Uniforme de combate anticuado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720522
+    m_Localized: "Parte superior de Ropa t\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720523
+    m_Localized: "Parte superior de Ch\xE1ndal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720524
+    m_Localized: Chaqueta de cuero real
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720525
+    m_Localized: Camisa de Golf lujosa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720526
+    m_Localized: Parte superior de Ropa de mafioso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720527
+    m_Localized: "Parte superior de Oficial de polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720528
+    m_Localized: Parte superior de Uniforme de combate nuevo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720529
+    m_Localized: Abrigo funcional de lujo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720530
+    m_Localized: Parte superior de Ropa de moda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720531
+    m_Localized: "Chaqueta con decoraci\xF3n de metal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720532
+    m_Localized: Camisa de Golf elegante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720533
+    m_Localized: "Chaqueta de traje de Dise\xF1ador"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720534
+    m_Localized: Parte superior de Patrulla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720535
+    m_Localized: Parte superior de Paracaidista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720536
+    m_Localized: Pantalones usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720537
+    m_Localized: Vaqueros usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720538
+    m_Localized: Vaqueros azules usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720539
+    m_Localized: "Pantalones de algod\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720540
+    m_Localized: Pantalones de Traje usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720541
+    m_Localized: Pantalones de Uniforme de trabajo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720542
+    m_Localized: Pantalones Verde militar usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720543
+    m_Localized: "Pantalones de algod\xF3n gruesos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720544
+    m_Localized: Pantalones cortos simples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720545
+    m_Localized: Vaqueros gruesos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720546
+    m_Localized: Pantalones de Golf usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720547
+    m_Localized: Pantalones de Traje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720548
+    m_Localized: "Pantalones de Polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720549
+    m_Localized: Pantalones de Uniforme de combate anticuado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720550
+    m_Localized: "Pantalones de Ropa t\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720551
+    m_Localized: "Pantalones de Ch\xE1ndal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720552
+    m_Localized: Vaqueros descoloridos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720553
+    m_Localized: Pantalones de Golf lujosos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720554
+    m_Localized: Parte inferior de Ropa de mafioso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720555
+    m_Localized: "Pantalones de Oficial de polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728278720556
+    m_Localized: Pantalones de Uniforme de combate nuevo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914816
+    m_Localized: Pantalones funcionales de lujo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914817
+    m_Localized: Parte inferior de Ropa de moda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914818
+    m_Localized: Pantalones con decoraciones de metal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914819
+    m_Localized: Pantalones de Golf elegantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914820
+    m_Localized: "Pantalones de Traje de dise\xF1ador"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914821
+    m_Localized: Pantalones de Patrulla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914822
+    m_Localized: Pantalones de Paracaidista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914823
+    m_Localized: Bandana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914824
+    m_Localized: Gorro de tela usado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914825
+    m_Localized: "Gorro de tela peque\xF1o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914826
+    m_Localized: Sombrero de ala usado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914827
+    m_Localized: Peinado de aprendiz de mafioso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914828
+    m_Localized: Sombrero de trabajo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914829
+    m_Localized: Casco de combate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914830
+    m_Localized: Gorra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914831
+    m_Localized: Gorro de tela naranja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914832
+    m_Localized: Boina blanca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914833
+    m_Localized: Visor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914834
+    m_Localized: Fedora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914835
+    m_Localized: "Gorra de polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914836
+    m_Localized: Casco antibalas anticuado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914837
+    m_Localized: Equipo de cabeza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914838
+    m_Localized: Gorro de tela de moda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914839
+    m_Localized: Boina de cuero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914840
+    m_Localized: "Sombrero de Dise\xF1ador"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914841
+    m_Localized: Fedora lujoso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914842
+    m_Localized: Gafas de sol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914843
+    m_Localized: Casco antibalas nuevo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914844
+    m_Localized: Gafas reforzadas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914845
+    m_Localized: Sombrero de ropa de moda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914846
+    m_Localized: "Sombrero con decoraci\xF3n de metal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914847
+    m_Localized: Visor elegante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914848
+    m_Localized: Peinado de Jefe mafioso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914849
+    m_Localized: Casco de Patrulla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914850
+    m_Localized: Casco de Paracaidista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914851
+    m_Localized: Zapatos usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914852
+    m_Localized: Mocasines usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914853
+    m_Localized: Zapatos Oxford usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914854
+    m_Localized: Zapatos de Golf usados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914855
+    m_Localized: Zapatos Oxford antiguos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914856
+    m_Localized: Zapatos de trabajo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914857
+    m_Localized: Zapatillas usadas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914858
+    m_Localized: Zapatos simples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914859
+    m_Localized: Zapatillas simples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914860
+    m_Localized: "Zapatos Oxford de cuero sint\xE9tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914861
+    m_Localized: Zapatos de Golf simples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914862
+    m_Localized: Zapatos Oxford simples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914863
+    m_Localized: "Zapatos de Polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914864
+    m_Localized: Botas de combate anticuadas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914865
+    m_Localized: "Zapatos de monta\xF1a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914866
+    m_Localized: Zapatillas funcionales
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914867
+    m_Localized: Zapatos Oxford de cuero real
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914868
+    m_Localized: Zapatos de Golf lujosos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914869
+    m_Localized: Zapatos de Mafioso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914870
+    m_Localized: "Zapatos de Oficial de polic\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914871
+    m_Localized: Botas de combate nuevas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914872
+    m_Localized: Zapatillas funcionales lujosas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914873
+    m_Localized: "Zapatillas pr\xE9mium"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914874
+    m_Localized: "Zapatos Oxford con decoraci\xF3n de metal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914875
+    m_Localized: Zapatos de Golf elegantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914876
+    m_Localized: Zapatos hechos a mano lujosos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914877
+    m_Localized: Botas de Patrulla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914878
+    m_Localized: Botas de Paracaidista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914879
+    m_Localized: Llave inglesa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914880
+    m_Localized: Cuchillo de cocina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914881
+    m_Localized: Martillo de carpintero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914882
+    m_Localized: Daga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914883
+    m_Localized: "Bate de b\xE9isbol 1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914884
+    m_Localized: Palo de golf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914885
+    m_Localized: Cadena
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914886
+    m_Localized: Palanca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914887
+    m_Localized: Hoz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914888
+    m_Localized: "Tuber\xEDa de hierro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914889
+    m_Localized: "Bate de b\xE9isbol 2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914890
+    m_Localized: Palo de golf 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914891
+    m_Localized: Pala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914892
+    m_Localized: Hacha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914893
+    m_Localized: Mangual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914894
+    m_Localized: Mazo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914895
+    m_Localized: Machete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914896
+    m_Localized: Cimitarra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914897
+    m_Localized: Lucero del alba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914898
+    m_Localized: Espada larga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914899
+    m_Localized: Uchigatana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914900
+    m_Localized: Hacha de doble filo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914901
+    m_Localized: Ropera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914902
+    m_Localized: Espada ancha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914903
+    m_Localized: Vengador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914904
+    m_Localized: Segador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914905
+    m_Localized: El dorado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914906
+    m_Localized: Verdugo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914907
+    m_Localized: Pistola hecha a mano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914908
+    m_Localized: Smith 632
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914909
+    m_Localized: K4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914910
+    m_Localized: Walther P36
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914911
+    m_Localized: Dellinger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914912
+    m_Localized: Trabuco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914913
+    m_Localized: Glock 71
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914914
+    m_Localized: HS2200
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914915
+    m_Localized: Walther KPP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914916
+    m_Localized: "Rev\xF3lver Brown"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914917
+    m_Localized: "Rev\xF3lver de plata"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914918
+    m_Localized: "Rev\xF3lver de Cali"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914919
+    m_Localized: Colt Amazon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914920
+    m_Localized: Brown Hi-Power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914921
+    m_Localized: CX75
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728282914922
+    m_Localized: CX75 SP-1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109120
+    m_Localized: N1911
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109121
+    m_Localized: SH9MK2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109122
+    m_Localized: Rebecca 92
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109123
+    m_Localized: EAS Witness Elite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109124
+    m_Localized: "\xC1guila del desierto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109125
+    m_Localized: G90 modificada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109126
+    m_Localized: "Tablatura de percusi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109127
+    m_Localized: Mosquete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109128
+    m_Localized: Director de orquesta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109129
+    m_Localized: Genocida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109130
+    m_Localized: Dictador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109131
+    m_Localized: Golpe de estado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109132
+    m_Localized: Rifle hecho a mano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109133
+    m_Localized: Rifle de caza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109134
+    m_Localized: Mosin-Nagant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109135
+    m_Localized: M1927
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109136
+    m_Localized: Kar97k
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109137
+    m_Localized: Rifle Gewehr
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109138
+    m_Localized: N1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109139
+    m_Localized: Fyodorov 1916
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109140
+    m_Localized: SG44
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109141
+    m_Localized: SG45
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109142
+    m_Localized: mp39
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109143
+    m_Localized: M16AA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109144
+    m_Localized: K20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109145
+    m_Localized: SIG-51
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109146
+    m_Localized: AK47
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109147
+    m_Localized: HK614
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109148
+    m_Localized: N4A1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109149
+    m_Localized: G63
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109150
+    m_Localized: G63A2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728287109151
+    m_Localized: FANAS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303424
+    m_Localized: Steyr A1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303425
+    m_Localized: M59
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303426
+    m_Localized: Subfusil Tommy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303427
+    m_Localized: MG121
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303428
+    m_Localized: Luchador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303429
+    m_Localized: Aniquilador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303430
+    m_Localized: Crueldad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6728291303431
+    m_Localized: Inmortalidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2619822490370048
+    m_Localized: "Est\xE1 siendo invocado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603190633271296
+    m_Localized: Antena
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603202490568704
+    m_Localized: "Receptor de sat\xE9lite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603208421314560
+    m_Localized: Pararrayos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603216717647872
+    m_Localized: "Bast\xF3n bruto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603221700481024
+    m_Localized: "Bast\xF3n decorado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603227455066112
+    m_Localized: Varita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603268366307328
+    m_Localized: "Varita \xF3ptica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603275811196928
+    m_Localized: Varita motorizada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603282635329536
+    m_Localized: "Varita pr\xE1ctica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603289685954560
+    m_Localized: "Bast\xF3n de resistencia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603298972143616
+    m_Localized: "Bast\xF3n ps\xEDquico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603303711707136
+    m_Localized: "Bast\xF3n motorizado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603318505017344
+    m_Localized: "Bast\xF3n qu\xEDmico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603324259602432
+    m_Localized: "Bast\xF3n el\xE9ctrico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603329968050176
+    m_Localized: "Bast\xF3n de vapor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603336465027072
+    m_Localized: "Bast\xF3n electromagn\xE9tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603344048328704
+    m_Localized: "Bast\xF3n de combusti\xF3n interna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603350641774592
+    m_Localized: "Bast\xF3n de circulaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603357906309120
+    m_Localized: "Bast\xF3n divisor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603365099540480
+    m_Localized: "Bast\xF3n de fusi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603373127438336
+    m_Localized: Rama ligera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603378923966464
+    m_Localized: Oppenheimer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603393847300096
+    m_Localized: Einstein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603399408947200
+    m_Localized: Frankenstein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603407441039360
+    m_Localized: Philip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603413774438400
+    m_Localized: "Lun\xE1tico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603420313358336
+    m_Localized: "D\xEDa del juicio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 108603426743226368
+    m_Localized: Agujero negro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116269911133360128
+    m_Localized: Sombrero de Nobleza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270626635485184
+    m_Localized: Parte superior de Nobleza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270649955815424
+    m_Localized: Parte inferior de Nobleza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270673854959616
+    m_Localized: Zapatos de Nobleza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270730452897792
+    m_Localized: Arma Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270748907835392
+    m_Localized: Sombrero Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270778825805824
+    m_Localized: Parte superior Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270804876627968
+    m_Localized: Parte inferior Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116270822601756672
+    m_Localized: Zapatos Steampunk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116271785429405696
+    m_Localized: Estoque de Nobleza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626090768404480
+    m_Localized: Arma de Halloween
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626091598876672
+    m_Localized: Sombrero de Halloween
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626092488069120
+    m_Localized: Parte superior de Halloween
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626093452759040
+    m_Localized: Parte inferior de Halloween
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626094375505920
+    m_Localized: Zapatos de Halloween
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626231827042304
+    m_Localized: Arma Wuxia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626232657514496
+    m_Localized: Sombrero Wuxia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626233567678464
+    m_Localized: Parte superior Wuxia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626234360401920
+    m_Localized: Parte inferior Wuxia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626235245400064
+    m_Localized: Zapatos Wuxia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626347438837760
+    m_Localized: Arma de juguete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626348093149184
+    m_Localized: Sombrero de Disfraz de conejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626348894261248
+    m_Localized: Parte superior de Disfraz de conejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626349653430272
+    m_Localized: Parte inferior de Disfraz de conejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626350374850560
+    m_Localized: Zapatos de Disfraz de conejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626508865015808
+    m_Localized: "Arma T\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626513923346432
+    m_Localized: "Casco T\xE9cnico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626519363358720
+    m_Localized: "Parte superior T\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626522798493696
+    m_Localized: "Parte inferior T\xE9cnica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626526401400832
+    m_Localized: "Zapatos T\xE9cnicos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626823425232896
+    m_Localized: Arma de Mago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626827183329280
+    m_Localized: Sombrero de Mago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626829368561664
+    m_Localized: Parte superior de Mago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626835353833472
+    m_Localized: Parte inferior de Mago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121626835932647424
+    m_Localized: Zapatos de Mago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136472477049786368
+    m_Localized: "Arma de Pap\xE1 Noel cascanueces"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136472521240973312
+    m_Localized: "Sombrero de Pap\xE1 Noel cascanueces"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136472536055255040
+    m_Localized: "Parte superior de Pap\xE1 Noel cascanueces"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136472546671038464
+    m_Localized: "Parte inferior de Pap\xE1 Noel cascanueces"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136472633283416064
+    m_Localized: "Zapatos de Pap\xE1 Noel cascanueces"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

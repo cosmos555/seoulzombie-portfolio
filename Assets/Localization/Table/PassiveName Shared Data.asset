@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: PassiveName Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: PassiveName
+  m_TableCollectionNameGuidString: 640e3cc4d8acd49489badb0d1008d187
+  m_Entries:
+  - m_Id: 8529756160
+    m_Key: Passive0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52964212736
+    m_Key: Passive1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59742208000
+    m_Key: Passive2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66306293760
+    m_Key: Passive3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72039907328
+    m_Key: Passive4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81409982464
+    m_Key: Passive5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89442074624
+    m_Key: Passive6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97599995904
+    m_Key: Passive7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105208463360
+    m_Key: Passive8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111093071872
+    m_Key: Passive9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121503334400
+    m_Key: Passive10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132421107712
+    m_Key: Passive11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140201541632
+    m_Key: Passive12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 148137164800
+    m_Key: Passive13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155154235392
+    m_Key: Passive14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460857838145536
+    m_Key: Passive15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460859050299392
+    m_Key: Passive16
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460860140818432
+    m_Key: Passive17
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460861092925440
+    m_Key: Passive18
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460864326733824
+    m_Key: Passive19
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467631546830848
+    m_Key: Passive20
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467633245523968
+    m_Key: Passive21
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467634973577216
+    m_Key: Passive22
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469838195331072
+    m_Key: Passive23
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469839256489984
+    m_Key: Passive24
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469840485421056
+    m_Key: Passive25
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469841743712256
+    m_Key: Passive26
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489665387565056
+    m_Key: Passive27
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489666381615104
+    m_Key: Passive28
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489667484717056
+    m_Key: Passive29
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489668592013312
+    m_Key: Passive30
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495770926845952
+    m_Key: Passive31
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495771916701696
+    m_Key: Passive32
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495772906557440
+    m_Key: Passive33
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498160539275264
+    m_Key: Passive34
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498161378136064
+    m_Key: Passive35
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498162376380416
+    m_Key: Passive36
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498163315904512
+    m_Key: Passive37
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498164419006464
+    m_Key: Passive38
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 0
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1691596220589

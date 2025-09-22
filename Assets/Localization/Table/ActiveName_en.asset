@@ -1,0 +1,259 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ActiveName_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: e44d7b6f3bec3114cb6870ce6dd35654, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 55216553984
+    m_Localized: Swift Blow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136896
+    m_Localized: Enhance DEF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136897
+    m_Localized: Identify Weaknesses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136898
+    m_Localized: Emergency Treatment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136899
+    m_Localized: Battle Fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136900
+    m_Localized: Push Away
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136901
+    m_Localized: Charge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136902
+    m_Localized: Electric Bomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136903
+    m_Localized: Military Drone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136904
+    m_Localized: Grenade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136905
+    m_Localized: Stopping Power Round
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136906
+    m_Localized: Piercing Bullet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136907
+    m_Localized: HP Potion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136908
+    m_Localized: Nerve Agent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136909
+    m_Localized: Sniper Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136910
+    m_Localized: Support Fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136911
+    m_Localized: Mini Gun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136912
+    m_Localized: Incendiary Bomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136913
+    m_Localized: Electricity Burst
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136914
+    m_Localized: Install Turret
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136915
+    m_Localized: Sword Dance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55229136916
+    m_Localized: Flamethrower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12731734288875520
+    m_Localized: Adrenalin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14182004156170240
+    m_Localized: Luminescent Bomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15220706286403584
+    m_Localized: Chain Attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15278853143298048
+    m_Localized: Automatic Shotgun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15603511071768576
+    m_Localized: Seize Opportunity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16995311766372352
+    m_Localized: Air Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17040630403203072
+    m_Localized: Enhance ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17073850389790720
+    m_Localized: Overdrive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17086522971815936
+    m_Localized: Burst Fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17361382914555904
+    m_Localized: Tactical Fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17441546843357184
+    m_Localized: Spiral Strike
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17441661549182976
+    m_Localized: Rocket Launcher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19228532247789568
+    m_Localized: Combat Robot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19636268827574272
+    m_Localized: Plasma Blaster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93257371633696768
+    m_Localized: Rapid Fire Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 100420114128277504
+    m_Localized: Recover SP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106152059999064064
+    m_Localized: Discharge Electricity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106197418842492928
+    m_Localized: Fireball
+    m_Metadata:
+      m_Items: []
+  - m_Id: 125858645810057216
+    m_Localized: Knife Throw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121160893175926784
+    m_Localized: Power Saw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121160726775304192
+    m_Localized: Revenge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128054685153857536
+    m_Localized: Shuriken Throw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128054761213366272
+    m_Localized: Lightning Orb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128054782595928064
+    m_Localized: Quick Reload
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128054809842126848
+    m_Localized: Telekinetic Sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133990613630291968
+    m_Localized: Overcharge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158780666042617856
+    m_Localized: Lifesteal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158780696338075648
+    m_Localized: Shinobi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158780774083694592
+    m_Localized: Volley Fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158780800713330688
+    m_Localized: B29 Blaster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158780876080779264
+    m_Localized: Call Car
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158781100203413504
+    m_Localized: Summon Tank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158781124324855808
+    m_Localized: Ice Ball
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158781247800971264
+    m_Localized: Blizzard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158781268650856448
+    m_Localized: Ice Orb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158781337890426880
+    m_Localized: Gravity Blaster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158781452432674816
+    m_Localized: Psionic Shield
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

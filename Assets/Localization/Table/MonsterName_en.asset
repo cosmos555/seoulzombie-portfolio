@@ -1,0 +1,435 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MonsterName_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: ea6f025ce4bf94f41ab8f1fd316b47b4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4317435035648
+    m_Localized: Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035649
+    m_Localized: Fat Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035650
+    m_Localized: Elderly Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035651
+    m_Localized: Office Worker Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035652
+    m_Localized: Part-Timer Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035653
+    m_Localized: Muscular Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035654
+    m_Localized: Baseball Club Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035655
+    m_Localized: Power Saw Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035656
+    m_Localized: Wolf Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035657
+    m_Localized: Hound Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035658
+    m_Localized: Executioner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035659
+    m_Localized: Unemployed Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035660
+    m_Localized: Beast Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035661
+    m_Localized: Failed Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035662
+    m_Localized: Hedgehog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035663
+    m_Localized: Leaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035664
+    m_Localized: City Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035665
+    m_Localized: One Hand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035666
+    m_Localized: Red Rock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035667
+    m_Localized: Rock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035668
+    m_Localized: Gladiator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035669
+    m_Localized: Prisoner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035670
+    m_Localized: Wing Graft Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035671
+    m_Localized: Successful Graft Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035672
+    m_Localized: Failed Graft Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035673
+    m_Localized: Warm Body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035674
+    m_Localized: Barricade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035675
+    m_Localized: Zombie Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035676
+    m_Localized: Bear
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035677
+    m_Localized: Insect Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035678
+    m_Localized: Butler Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035679
+    m_Localized: Citizen Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035680
+    m_Localized: Doctor Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035681
+    m_Localized: Fanatic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035682
+    m_Localized: Fanatic Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035683
+    m_Localized: Gruesome Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035684
+    m_Localized: Goblin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035685
+    m_Localized: Hobgoblin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035686
+    m_Localized: Knight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035687
+    m_Localized: Madame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035688
+    m_Localized: Maiden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035689
+    m_Localized: Employee Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035690
+    m_Localized: Police Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035691
+    m_Localized: Military Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035692
+    m_Localized: Student Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4317435035693
+    m_Localized: Undertaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48981318057037824
+    m_Localized: Jason
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48982909325643776
+    m_Localized: Ore Vein
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83711495945031680
+    m_Localized: Cthulhi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83408822595194880
+    m_Localized: Doctor Z
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83414053538205696
+    m_Localized: Abomination
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83747542099791872
+    m_Localized: Fanatic Bishop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83747026707910656
+    m_Localized: Lycanthrope
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83745434512363520
+    m_Localized: Vampire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83745012707987456
+    m_Localized: Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83744343011856384
+    m_Localized: Terracotta Soldier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83743695532953600
+    m_Localized: Skeleton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83743349091831808
+    m_Localized: Dullahan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83741599400169472
+    m_Localized: Quetzalcoatl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83741239151398912
+    m_Localized: Mythical Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83740600748969984
+    m_Localized: Chimera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83739299436793856
+    m_Localized: Mummy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83738757209755648
+    m_Localized: Infected Machine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83738248709115904
+    m_Localized: Machine Cluster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83737423286865920
+    m_Localized: Nurse Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83736617330380800
+    m_Localized: Horus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83735841438666752
+    m_Localized: Giant Wasp Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83725433562697728
+    m_Localized: One-Tailed Fox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83725102799884288
+    m_Localized: Nine-Tailed Fox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83723695996768256
+    m_Localized: Cursed Mushroom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83712627421450240
+    m_Localized: Cthulhu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83708723321344000
+    m_Localized: Witch Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83708167697698816
+    m_Localized: Follower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83708083635458048
+    m_Localized: Jiangshi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83707122791714816
+    m_Localized: Bat Specimen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83706360233693184
+    m_Localized: Fanatic Warrior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83705949523251200
+    m_Localized: Tree Spirit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83681773945065472
+    m_Localized: Spider
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83680305984802816
+    m_Localized: Skeleton Soldier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83679749610377216
+    m_Localized: Skeleton Guard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83679022620053504
+    m_Localized: Skeleton King
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83674664687865856
+    m_Localized: Skeleton Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83432113351397376
+    m_Localized: Reaper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83431814045863936
+    m_Localized: Otaku Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83431359156817920
+    m_Localized: Oni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83430606795149312
+    m_Localized: Nurse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83429648417656832
+    m_Localized: Orc Centurion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83427409326215168
+    m_Localized: Orc Archer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83426902176141312
+    m_Localized: Orc Sorcerer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83426303183392768
+    m_Localized: Orc Warrior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83425228065837056
+    m_Localized: Lich
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83423309679267840
+    m_Localized: Kimono Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83421920647417856
+    m_Localized: Host Zombie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83421357142675456
+    m_Localized: Fish People Monster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83420683835248640
+    m_Localized: Fish People
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83420107793731584
+    m_Localized: Cursed Zucchini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419353565597696
+    m_Localized: Hell's Gatekeeper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419335035162624
+    m_Localized: Angel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419314378215424
+    m_Localized: Punisher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83419226239111168
+    m_Localized: Butcher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83754583128248320
+    m_Localized: "Erzs\xE9bet"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83748490159296512
+    m_Localized: Wolf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83748088349167616
+    m_Localized: Bug
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,294 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tutorial_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: c139ba87faba85e4e8c4adda82576da4, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1441430310765461507
+  m_TableData:
+  - m_Id: 10211672064
+    m_Localized: "<color=orange>\xA1Toca aqu\xED!</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 3440590307328
+    m_Localized: '[Tutorial]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66761377038336
+    m_Localized: Toca <color=orange>Inventario</color> para <color=orange>ponerte</color>
+      <color=orange>todo el equipo</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 386711832608768
+    m_Localized: "Toca <color=orange>Habilidades</color> para equipar las habilidades
+      disponibles en las <color=orange>ranuras r\xE1pidas</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 386756413865984
+    m_Localized: Toca <color=orange>Mascota</color> para <color=orange>comprar e
+      invocar</color> <color=orange>Gatos</color> mascota.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 394866935316480
+    m_Localized: Toca <color=orange>AUTO</color> en la parte inferior derecha para
+      <color=orange>prepararte para la batalla</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 396110768750592
+    m_Localized: "Toca <color=orange>Modo L\xEDmite</color> para entrar en la <color=orange>batalla</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 402112322846720
+    m_Localized: <color=orange>Mata</color> enemigos <color=orange>50</color> veces.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 436272915660800
+    m_Localized: <color=orange>Elimina</color> al <color=orange>Jefe</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 457478586875904
+    m_Localized: "Prueba a <color=orange>invocar un arma</color> tocando el bot\xF3n
+      <color=orange>Invocaci\xF3n</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 458189445906432
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.15
+      de ATQ o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 459324663644160
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.15
+      de ATQ de Habilidad o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 462862689091584
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.15
+      de PS M\xE1x. o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 808942391902208
+    m_Localized: "Toca el bot\xF3n <color=orange>Misi\xF3n</color> y prueba el desaf\xEDo
+      de la <color=orange>Patrulla nocturna</color> una vez."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 808984641126400
+    m_Localized: "Toca el bot\xF3n <color=orange>Inventario</color> y prueba a <color=orange>mejorar</color>
+      cualquier <color=orange>arma</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 810491960737792
+    m_Localized: "Toca el bot\xF3n <color=orange>Misi\xF3n</color> y prueba el desaf\xEDo
+      de la <color=orange>Defensa nocturna</color> una vez."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 60874104674947072
+    m_Localized: "Prueba a <color=orange>invocar una habilidad</color> tocando el
+      bot\xF3n <color=orange>Invocaci\xF3n</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 60874334510223360
+    m_Localized: "Toca el bot\xF3n de <color=orange>Habilidades</color> y <color=orange>mejora</color>
+      cualquier <color=orange>habilidad</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 60875362613825536
+    m_Localized: <color=orange>Llega</color> a <color=orange>Gwanghwamun 6</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 60875857520726016
+    m_Localized: <color=orange>Mata</color> enemigos <color=orange>500</color> veces.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 60881466446024704
+    m_Localized: <color=orange>Llega</color> a la <color=orange>Escuela</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121580236800
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.25
+      de ATQ o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121580236801
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.25
+      de ATQ de Habilidad o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121580236802
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.25
+      de PS M\xE1x. o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431104
+    m_Localized: <color=orange>Mata</color> enemigos <color=orange>500</color> veces.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431105
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.40
+      de ATQ o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431106
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.40
+      de ATQ de Habilidad o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431107
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.40
+      de PS M\xE1x. o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431108
+    m_Localized: <color=orange>Mata</color> enemigos <color=orange>500</color> veces.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431109
+    m_Localized: "<color=orange>Llega</color> a la <color=orange>Monta\xF1a Bukhansan</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431110
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.60
+      de ATQ o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431111
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.60
+      de ATQ de Habilidad o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431112
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.60
+      de PS M\xE1x. o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431113
+    m_Localized: <color=orange>Mata</color> enemigos <color=orange>500</color> veces.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431114
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.80
+      de ATQ o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431115
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.80
+      de ATQ de Habilidad o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431116
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.80
+      de PS M\xE1x. o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431117
+    m_Localized: <color=orange>Mata</color> enemigos <color=orange>500</color> veces.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431118
+    m_Localized: <color=orange>Llega</color> a la <color=orange>Plaza del Ayuntamiento</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431119
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.100
+      de ATQ o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431120
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.100
+      de ATQ de Habilidad o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431121
+    m_Localized: "Toca el bot\xF3n <color=orange>Estado</color> y alcanza el <color=orange>Nv.100
+      de PS M\xE1x. o m\xE1s alto</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65254121584431122
+    m_Localized: "Toca el bot\xF3n <color=orange>Misi\xF3n</color> y prueba el desaf\xEDo
+      de la <color=orange>Misi\xF3n de miner\xEDa</color> una vez."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 65430481380544512
+    m_Localized: Aprende <color=orange>Mejorar aguante</color> en <color=orange>Habilidades</color>
+      > <color=orange>Pasivas</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 85406752126504960
+    m_Localized: <color=orange>Cambia</color> tu <color=orange>apodo</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 85406754840219648
+    m_Localized: "<color=orange>Completa</color> <color=orange>todos los encargos
+      diarios</color> tocando el bot\xF3n <color=orange>Encargos</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  - m_Id: 87404194053197824
+    m_Localized: "<color=orange>Usa</color> todos los <color=orange>Potenciadores
+      de anuncio</color> de <color=orange>1\xAA vez gratis</color>."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461507
+  references:
+    version: 2
+    RefIds:
+    - rid: 1441430310765461507
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00c0a9600200000000906bc2a68536010090abb3fd6c2f010090eb11fd6c2f0100902b18ad74e80012902b2147d4e70011902b2147d4e70010902b2147d4e7000f902b2147d4e7000e902b2147d4e7000d902b2147d4e7000c902b2147d4e7000b902b2147d4e7000a902b2147d4e70009902b2147d4e70008902b2147d4e70007902b2147d4e70006902b2147d4e70005902b2147d4e70004902b2147d4e70003902b2147d4e70002902b2147d4e70001902b2147d4e70000902b2147d4e7000290eb2047d4e7000190eb2047d4e7000090eb2047d4e7000090eb045f4bd8000090eb164546d80000902bdcd145d80000906b7ce244d80000902bf9ac44d80000c0695d23e1020000c0296ac4df020000c0e993badf020000c0299ef8a4010000c069dbc0a1010000c0298bb8a0010000c0a90813a0010000c029b4c98c010000c02912b86d010000c0a9b94268010000c0691f2167010000c0a9bec05f010000c0695db65f010000c02918b83c0000

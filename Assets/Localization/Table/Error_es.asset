@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Error_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 72133070af583b844bf0320bb88521d2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7955255296
+    m_Localized: Este nombre es demasiado largo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45892734976
+    m_Localized: "Este nombre ya est\xE1 en uso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34007399164252160
+    m_Localized: No se pueden usar caracteres especiales.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34007526633345024
+    m_Localized: El apodo debe ser menor a 10 caracteres.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46697674160443392
+    m_Localized: "Este cup\xF3n ya ha sido usado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46711602198319104
+    m_Localized: "No se puede usar este cup\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46840290671824896
+    m_Localized: Contiene una palabra no permitida.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

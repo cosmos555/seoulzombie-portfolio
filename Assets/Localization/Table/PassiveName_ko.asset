@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: PassiveName_ko
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: 640e3cc4d8acd49489badb0d1008d187, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8529756160
+    m_Localized: "\uCCB4\uB825 \uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52964212736
+    m_Localized: "\uADFC\uB825 \uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59742208000
+    m_Localized: "\uC0AC\uACA9 \uD6C8\uB828"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66306293760
+    m_Localized: "\uAE30\uC220 \uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72039907328
+    m_Localized: "\uC2E0\uC18C\uC7AC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81409982464
+    m_Localized: "\uACF5\uACA9 \uBCF4\uC870"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89442074624
+    m_Localized: "\uD0C4\uC54C\uC9D1 \uAC1C\uC870"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97599995904
+    m_Localized: "DNA\uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105208463360
+    m_Localized: "\uB85C\uBD07\uD314 \uAE30\uC220"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111093071872
+    m_Localized: "\uBD80\uC2A4\uD130 \uC57D\uBB3C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121503334400
+    m_Localized: "\uD574\uBD80\uD559"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132421107712
+    m_Localized: "\uC9D1\uC911\uB825 \uD6C8\uB828"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140201541632
+    m_Localized: "\uADFC\uC811 \uC804\uD22C \uAE30\uC220"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 148137164800
+    m_Localized: "\uAD70\uC0AC \uD6C8\uB828"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155154235392
+    m_Localized: "\uADF9\uB300\uD654 \uC7A5\uCE58"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460857838145536
+    m_Localized: "\uCE58\uBA85\uD0C0 \uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460859050299392
+    m_Localized: "\uACF5\uACA9\uB825 \uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460860140818432
+    m_Localized: "\uB3D9\uAE30 \uBD80\uC5EC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460861092925440
+    m_Localized: "\uC5D0\uB108\uC9C0 \uC7AC\uD65C\uC6A9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460864326733824
+    m_Localized: "\uBB34\uAE30 \uAC1C\uC870"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467631546830848
+    m_Localized: "\uBA85\uC0C1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467633245523968
+    m_Localized: "\uC804\uC790 \uBB34\uAE30"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467634973577216
+    m_Localized: "\uC0AC\uC774\uD0A5 \uAC10\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469838195331072
+    m_Localized: "\uC0DD\uBA85\uB825 \uD761\uC218"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469839256489984
+    m_Localized: "\uC815\uBC00 \uAC1C\uC870"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469840485421056
+    m_Localized: "\uC804\uC790 \uC81C\uC5B4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469841743712256
+    m_Localized: "\uC784\uD50C\uB780\uD2B8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489665387565056
+    m_Localized: "\uADFC\uB825 \uAC15\uD654+"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489666381615104
+    m_Localized: "\uCE58\uBA85\uD0C0 \uAC15\uD654+"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489667484717056
+    m_Localized: "\uC804\uC790 \uBB34\uAE30+"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489668592013312
+    m_Localized: "\uADF9\uB300\uD654 \uC7A5\uCE58+"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495770926845952
+    m_Localized: "\uC0AC\uC774\uC624\uB2C9 \uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495771916701696
+    m_Localized: "\uD2B9\uC218 \uC12C\uC720"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495772906557440
+    m_Localized: "HP \uAC15\uD654"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498160539275264
+    m_Localized: "\uC2EC\uACF5 \uC5F0\uB9C8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498161378136064
+    m_Localized: "\uAE30\uC220 \uD601\uC2E0"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498162376380416
+    m_Localized: "\uC218\uB9CE\uC740 \uC8FD\uC74C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498163315904512
+    m_Localized: "\uAE30\uBB18\uD55C \uD050\uBE0C"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498164419006464
+    m_Localized: "\uAE30\uD615 \uAE30\uC220"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

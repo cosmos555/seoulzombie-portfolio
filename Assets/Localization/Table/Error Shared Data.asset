@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Error Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Error
+  m_TableCollectionNameGuidString: 72133070af583b844bf0320bb88521d2
+  m_Entries:
+  - m_Id: 7955255296
+    m_Key: Invalid input parameters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 45892734976
+    m_Key: Name not available
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34007399164252160
+    m_Key: sp_char_unavailable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34007526633345024
+    m_Key: too_long_for_nickname
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46697674160443392
+    m_Key: coupon_already_used
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46711602198319104
+    m_Key: unavailable_coupon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46840290671824896
+    m_Key: itsswear
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 0
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1687173556831

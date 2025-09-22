@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: SmallExplain Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: SmallExplain
+  m_TableCollectionNameGuidString: 5af949f300d2e604f9fb068d51ebd770
+  m_Entries:
+  - m_Id: 10140487680
+    m_Key: gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3814592319488
+    m_Key: dia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4183921758208
+    m_Key: exp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4646012424192
+    m_Key: part_weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4942994313216
+    m_Key: part_cloth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10267793264640
+    m_Key: ticket_search
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10845311176704
+    m_Key: ticket_defence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10987657465856
+    m_Key: ticket_mine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11080217366528
+    m_Key: ticket_raid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12016801255424
+    m_Key: dice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12841581776896
+    m_Key: item_summon_token
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13260953456640
+    m_Key: skill_summon_token
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14226138304512
+    m_Key: sp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13403119655030784
+    m_Key: mileage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15251142739726336
+    m_Key: adoff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16016136276250624
+    m_Key: dropBox1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340967550685184
+    m_Key: dropBox2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340991990894592
+    m_Key: dropBox3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340996017426432
+    m_Key: dropBox4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22605521591439360
+    m_Key: event_ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29442911941398528
+    m_Key: pickup_explain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32699550286974976
+    m_Key: raid_explain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34764191485890560
+    m_Key: hot_time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35114319996489728
+    m_Key: relic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48932812571250688
+    m_Key: ticket_pvp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48935139562721280
+    m_Key: pvp_explain
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 0
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1692960069001

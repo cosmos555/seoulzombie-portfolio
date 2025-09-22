@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tips_zh-hant
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-hant
+  m_SharedData: {fileID: 11400000, guid: fbdef9793e543c44abbc77efb17d0d50, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 25269342208
+    m_Localized: "\u89D2\u8272\u7B49\u7D1A\u7531\u5404\u80FD\u529B\u503C\u7684\u7B49\u7D1A\u7E3D\u548C\u6C7A\u5B9A\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29664972800
+    m_Localized: "\u6280\u80FD\u4E2D\u7684\u66B4\u64CA\u8FFD\u52A0\u50B7\u5BB3\u6703\u53D7\u5230\u6280\u80FD\u653B\u64CA\u529B\u4FC2\u6578\u7684\u5F71\u97FF\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73214431232
+    m_Localized: "\u89D2\u8272\u7684\u6027\u80FD\u6703\u96A8\u8457\u6280\u80FD\u7D44\u5408\u7684\u4F7F\u7528\u4E0D\u540C\u800C\u5929\u5DEE\u5730\u5225\uFF01"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 98535444480
+    m_Localized: "\u8CE6\u4E88\u7684\u6280\u80FD\u6703\u512A\u5148\u5F9E\u6700\u5DE6\u908A\u958B\u59CB\u88AB\u4F7F\u7528\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114876452864
+    m_Localized: "\u300C\u53BB\u9664\u5EE3\u544A\u300D\u72C0\u614B\u4E0B\u53EF\u7121\u9650\u4EAB\u53D7\u5EE3\u544A\u5546\u54C1\u548C\u5EE3\u544A\u589E\u76CA\uFF01"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120840753152
+    m_Localized: "\u5EFA\u8B70\u60A8\u6839\u64DA\u4F7F\u7528\u4E2D\u7684\u6B66\u5668\u7A2E\u985E\u4F86\u9078\u64C7\u80FD\u5B8C\u7F8E\u5951\u5408\u7684\u6280\u80FD\u7D44\u5408\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131079049216
+    m_Localized: "\u60F3\u8981\u5F97\u5230\u66F4\u9032\u4E00\u6B65\u7684\u63D0\u5347\uFF0C\u5C31\u9EDE\u64CA
+      \u300C\u7A81\u7834\u6A21\u5F0F\u300D\u5427\uFF01"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 138284863488
+    m_Localized: "\u6700\u591A\u53EF\u9818\u53D612\u5C0F\u6642\u7684\u96E2\u7DDA\u734E\u52F5\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147092901888
+    m_Localized: "\u82E5\u60F3\u5C07\u6280\u80FD\u5F37\u5316\u81F3\u4E00\u5B9A\u7A0B\u5EA6\uFF0C\u90A3\u5C31\u9700\u8981\u64C1\u6709\u4E00\u5B9A\u7A0B\u5EA6\u7684\u76F8\u540C\u6280\u80FD\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154713952256
+    m_Localized: "\u53EA\u8981\u4F7F\u7528\u91D1\u5E63\uFF0C\u88AB\u52D5\u6280\u80FD\u96A8\u6642\u90FD\u53EF\u9032\u884C\u91CD\u7F6E\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1538088466354176
+    m_Localized: "\u53EF\u96A8\u6642\u4F7F\u7528\u5176\u4ED6\u6B66\u5668\uFF0C\u4EE5\u4FBF\u66F4\u8F15\u9B06\u65B9\u4FBF\u5730\u66F4\u63DB\u6230\u9B25\u98A8\u683C\u3002"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

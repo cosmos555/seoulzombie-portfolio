@@ -1,0 +1,443 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Product_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: a355a82ba65c8734bb7e8424f92fb356, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10714549177782272
+    m_Localized: Skill Summon Token (Event)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10715674924781568
+    m_Localized: Halloween Skin Set (Event)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10722317796347904
+    m_Localized: 100 Event Tickets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10771362128564224
+    m_Localized: 4,000 Diamonds (Day Support)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10771524779479040
+    m_Localized: 4,000 Diamonds (Evening Support)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881676429987840
+    m_Localized: 1,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881707664969728
+    m_Localized: 4,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881713746710528
+    m_Localized: 18,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881718813429760
+    m_Localized: 66,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881723221643264
+    m_Localized: 250,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10881729919946752
+    m_Localized: 1,000,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13085788861075456
+    m_Localized: 10,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13085838894927872
+    m_Localized: 20,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13085889646006272
+    m_Localized: 30,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16717156352
+    m_Localized: 1,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182349759582208
+    m_Localized: 18,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182435612790784
+    m_Localized: 66,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182490512035840
+    m_Localized: 250,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1182689338822656
+    m_Localized: 1,000,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1531241915191296
+    m_Localized: 4,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1531321921540096
+    m_Localized: New Account Support Pack (Limited)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1538338291683328
+    m_Localized: Equipment Summon Package
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1538361125474304
+    m_Localized: Skill Summon Package
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1540493790646272
+    m_Localized: Weapon Support Event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1540516532162560
+    m_Localized: Armor Support Event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1540535272312832
+    m_Localized: New Account Support Event (Weapon)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3354362150359040
+    m_Localized: Ad Removal Package
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3659688162594816
+    m_Localized: 1,000 Diamonds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3739548637696000
+    m_Localized: 100,000 Gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746274367737856
+    m_Localized: Night Patrol Mission Ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746561086164992
+    m_Localized: Night Defense Mission Ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746651565690880
+    m_Localized: Night Mining Mission Ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3746724005515264
+    m_Localized: World Raid Ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3765029789470720
+    m_Localized: Weapon Part
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3765051536936960
+    m_Localized: Armor Part
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3766067980374016
+    m_Localized: Dice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3773216034885632
+    m_Localized: New Account Support Event (Armor)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3777509274128384
+    m_Localized: Equipment Summon Token
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3777533638840320
+    m_Localized: Skill Summon Token
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4368890954747904
+    m_Localized: Suit Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4375263725719552
+    m_Localized: Hoodie Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4375288115597312
+    m_Localized: Uniform Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445784475668480
+    m_Localized: Nobility Skin Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445824422219776
+    m_Localized: Steampunk Skin Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253005772427264
+    m_Localized: Level Pass 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253044922060800
+    m_Localized: Stage Pass 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253050592759808
+    m_Localized: Cumulative Skill Level Pass 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253056972296192
+    m_Localized: Level Pass 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253068775067648
+    m_Localized: Stage Pass 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253075125243904
+    m_Localized: Cumulative Skill Level Pass 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253081332813824
+    m_Localized: Level Pass 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253087645241344
+    m_Localized: Stage Pass 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253097149534208
+    m_Localized: Cumulative Skill Level Pass 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253104523120640
+    m_Localized: Level Pass 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253126576771072
+    m_Localized: Stage Pass 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253134281707520
+    m_Localized: Cumulative Skill Level Pass 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253139457478656
+    m_Localized: Level Pass 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253143735668736
+    m_Localized: Stage Pass 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9253148508786688
+    m_Localized: Cumulative Skill Level Pass 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9903545615355904
+    m_Localized: 2,000 Diamonds (Free)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10710782084616192
+    m_Localized: 1,000 Diamonds (Event)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10714344684490752
+    m_Localized: Weapon Part 500 (Event)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10714346748088320
+    m_Localized: Armor Part 2,000 (Event)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10714350988529664
+    m_Localized: Equipment Summon Token (Event)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16852879128891392
+    m_Localized: 250,000 Diamonds (Special Price)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17630277063643136
+    m_Localized: Rabbit Head Skin Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19398241295241216
+    m_Localized: Swim in Gold Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19398330923323392
+    m_Localized: Enhance Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19398351458635776
+    m_Localized: Premium Enhance Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625748653117440
+    m_Localized: Skill Summon Package
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19625699344879616
+    m_Localized: Equipment Summon Package
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19628603946536960
+    m_Localized: Halloween Skin Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404386554155008
+    m_Localized: Raid Success Reward (1st place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404440702619648
+    m_Localized: Raid Success Reward (2nd and 3rd place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404512945311744
+    m_Localized: Raid Success Reward (4th to 10th place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20404579647328256
+    m_Localized: Raid Success Reward (11th to 1000 place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256435687919616
+    m_Localized: 1,000 Dice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256596099076096
+    m_Localized: Tech Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256660624248832
+    m_Localized: Tech Shoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256650763440128
+    m_Localized: Tech Bottom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256645122101248
+    m_Localized: Tech Top
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23256629217300480
+    m_Localized: Tech Helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268460296114176
+    m_Localized: Daily Ticket Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268521100939264
+    m_Localized: Daily Value Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268419112243200
+    m_Localized: Equipment Summon Token
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23268445100150784
+    m_Localized: Skill Summon Token
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23269703437488128
+    m_Localized: Lucky Dollar Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24656868671197184
+    m_Localized: Blue Dragon's Year Skin Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35516574948102144
+    m_Localized: Weekly Value Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37101733006774272
+    m_Localized: Arena Ticket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37106937701830656
+    m_Localized: Daily Ticket Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296441381326848
+    m_Localized: Arena Reward (1st place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296637095940096
+    m_Localized: Arena Reward (2nd and 3rd place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296652845551616
+    m_Localized: Arena Reward (4th to 10th place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296776300695552
+    m_Localized: Arena Reward (11th to 100th place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37296801713983488
+    m_Localized: Arena Reward (101th to 1000th place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752778464661504
+    m_Localized: 1,000 Diamonds (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752810043576320
+    m_Localized: 4,000 Diamonds (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752816100151296
+    m_Localized: 18,000 Diamonds (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752821221396480
+    m_Localized: 66,000 Diamonds (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752829731639296
+    m_Localized: 250,000 Diamonds (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37752878272319488
+    m_Localized: 1,000,000 Diamonds (x2)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38477102058278912
+    m_Localized: New Account Limited Pack (Weapon)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38477125101785088
+    m_Localized: New Account Limited Pack (Armor)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38477132613783552
+    m_Localized: New Account Limited Pack (Resource)
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

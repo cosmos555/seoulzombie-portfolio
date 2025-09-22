@@ -1,0 +1,395 @@
+{
+    "Addons": [
+        {
+            "Type": "BansheeGz.BGDatabase.BGAddonCodeGen",
+            "Config": "{\"GeneratorClass\":\"BansheeGz.BGDatabase.Editor.BGExtensionClassesGenerator\",\"SourceFile\":\"Assets/BansheeGz/BGDatabase/BGCodeGenerate.cs\",\"ClassesNamePrefix\":\"DB_\",\"FieldsNamePrefix\":\"f_\",\"Package\":\"\",\"EntitiesPrefix\":\"\",\"ReferenceClassPostfix\":\"\",\"ReferenceListClassPostfix\":\"\",\"FieldReferenceClassPostfix\":\"\",\"ReadOnly\":false}"
+        }
+    ],
+    "Metas": [
+        {
+            "Id": "flfzoagL/0m2uhu42cLaDQ",
+            "Name": "Map",
+            "Addon": "",
+            "IsSystem": false,
+            "Type": "BansheeGz.BGDatabase.BGMetaRow",
+            "Config": "",
+            "Comment": "",
+            "UserDefinedReadonly": false,
+            "UniqueName": false,
+            "Singleton": false,
+            "EmptyName": false,
+            "Fields": [
+                {
+                    "Id": "1lTyqQPefUem/onXacidug",
+                    "Name": "no",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldInt",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "zNtMubPFEkmHezNxAPVqHA",
+                    "Name": "name",
+                    "Addon": "",
+                    "IsSystem": true,
+                    "Type": "BansheeGz.BGDatabase.BGFieldEntityName",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "fnvaEu34p0qsd+HgClMNcQ",
+                    "Name": "type",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldString",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "Y0OdsDA7b0SNbf6XnAFDEw",
+                    "Name": "mapGroup",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldInt",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "LtPJlN9sFECiNeZSJ7WAhQ",
+                    "Name": "scene",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldString",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "lvJG+8zR2EeaIb+f6NusoQ",
+                    "Name": "goal",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldInt",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "Al4SacwpV06/QOoI7NP3ww",
+                    "Name": "open",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldBool",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                }
+            ],
+            "Keys": [
+                {
+                    "Id": "Z/0YU7TH1kGW8foKpfDZYQ",
+                    "Name": "number",
+                    "Unique": true,
+                    "FieldIds": [
+                        "1lTyqQPefUem/onXacidug"
+                    ]
+                }
+            ],
+            "Entities": [
+                {
+                    "Id": "Z0rlldFGz060kZsbjOPwbg",
+                    "Values": [
+                        {
+                            "Name": "no",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "name",
+                            "Value": "마을"
+                        },
+                        {
+                            "Name": "type",
+                            "Value": "town"
+                        },
+                        {
+                            "Name": "mapGroup",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "scene",
+                            "Value": "Town"
+                        },
+                        {
+                            "Name": "goal",
+                            "Value": "0"
+                        },
+                        {
+                            "Name": "open",
+                            "Value": "1"
+                        }
+                    ]
+                },
+                {
+                    "Id": "0HwEsaGTN0SeTStSFytZOg",
+                    "Values": [
+                        {
+                            "Name": "no",
+                            "Value": "1"
+                        },
+                        {
+                            "Name": "name",
+                            "Value": "도심지_1"
+                        },
+                        {
+                            "Name": "type",
+                            "Value": "field"
+                        },
+                        {
+                            "Name": "mapGroup",
+                            "Value": "1"
+                        },
+                        {
+                            "Name": "scene",
+                            "Value": "Field1_1"
+                        },
+                        {
+                            "Name": "goal",
+                            "Value": "50"
+                        },
+                        {
+                            "Name": "open",
+                            "Value": "1"
+                        }
+                    ]
+                },
+                {
+                    "Id": "xWg2RwFGj0GFE1erk+Egeg",
+                    "Values": [
+                        {
+                            "Name": "no",
+                            "Value": "2"
+                        },
+                        {
+                            "Name": "name",
+                            "Value": "도심지 2"
+                        },
+                        {
+                            "Name": "type",
+                            "Value": "field"
+                        },
+                        {
+                            "Name": "mapGroup",
+                            "Value": "1"
+                        },
+                        {
+                            "Name": "scene",
+                            "Value": "Field1_2"
+                        },
+                        {
+                            "Name": "goal",
+                            "Value": "50"
+                        },
+                        {
+                            "Name": "open",
+                            "Value": "1"
+                        }
+                    ]
+                }
+            ],
+            "Indexes": []
+        },
+        {
+            "Id": "Jo/agtIZzE6naTv/vJYvXg",
+            "Name": "MapGroup",
+            "Addon": "",
+            "IsSystem": false,
+            "Type": "BansheeGz.BGDatabase.BGMetaRow",
+            "Config": "",
+            "Comment": "",
+            "UserDefinedReadonly": false,
+            "UniqueName": false,
+            "Singleton": false,
+            "EmptyName": false,
+            "Fields": [
+                {
+                    "Id": "pO5tKALbKEegMSehPq27lw",
+                    "Name": "no",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldInt",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "a/X36diTu0mV4Wl28TsaBQ",
+                    "Name": "name",
+                    "Addon": "",
+                    "IsSystem": true,
+                    "Type": "BansheeGz.BGDatabase.BGFieldEntityName",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "PBLYk0GWrUqvApJipgD7nw",
+                    "Name": "open",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldBool",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": true,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                }
+            ],
+            "Keys": [
+                {
+                    "Id": "uXFjMZQujUi+shCinuTBww",
+                    "Name": "number",
+                    "Unique": true,
+                    "FieldIds": [
+                        "pO5tKALbKEegMSehPq27lw"
+                    ]
+                }
+            ],
+            "Entities": [
+                {
+                    "Id": "SbVFoEwct0CUDrKp+6s1Yg",
+                    "Values": [
+                        {
+                            "Name": "no",
+                            "Value": "1"
+                        },
+                        {
+                            "Name": "name",
+                            "Value": "도심지"
+                        },
+                        {
+                            "Name": "open",
+                            "Value": "1"
+                        }
+                    ]
+                },
+                {
+                    "Id": "xNsqHxIBFkaQSlSy0NJhAg",
+                    "Values": [
+                        {
+                            "Name": "no",
+                            "Value": "2"
+                        },
+                        {
+                            "Name": "name",
+                            "Value": "고속도로"
+                        },
+                        {
+                            "Name": "open",
+                            "Value": "0"
+                        }
+                    ]
+                }
+            ],
+            "Indexes": []
+        },
+        {
+            "Id": "LpbNg6oIx0KUdcFV8+MpxQ",
+            "Name": "Item",
+            "Addon": "",
+            "IsSystem": false,
+            "Type": "BansheeGz.BGDatabase.BGMetaRow",
+            "Config": "",
+            "Comment": "",
+            "UserDefinedReadonly": false,
+            "UniqueName": false,
+            "Singleton": false,
+            "EmptyName": false,
+            "Fields": [
+                {
+                    "Id": "DTkmJUGh6k+CeC/PBd/OVw",
+                    "Name": "no",
+                    "Addon": "",
+                    "IsSystem": false,
+                    "Type": "BansheeGz.BGDatabase.BGFieldInt",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": false,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                },
+                {
+                    "Id": "n6wMZ60h90Cq4GMClLZdrw",
+                    "Name": "name",
+                    "Addon": "",
+                    "IsSystem": true,
+                    "Type": "BansheeGz.BGDatabase.BGFieldEntityName",
+                    "Config": "",
+                    "Comment": "",
+                    "UserDefinedReadonly": false,
+                    "DefaultValue": "",
+                    "Required": false,
+                    "StringFormatter": "",
+                    "CustomEditor": ""
+                }
+            ],
+            "Keys": [
+                {
+                    "Id": "toThL7thkEmgBs8r2xWG0g",
+                    "Name": "number",
+                    "Unique": true,
+                    "FieldIds": [
+                        "DTkmJUGh6k+CeC/PBd/OVw"
+                    ]
+                }
+            ],
+            "Entities": [],
+            "Indexes": []
+        }
+    ],
+    "Views": []
+}

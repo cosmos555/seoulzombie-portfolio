@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: Tips
+  m_EditorClassIdentifier: 
+  m_SharedTableData: {fileID: 11400000, guid: fbdef9793e543c44abbc77efb17d0d50, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: 6680ac494f03fa04c92b38abb57fad23, type: 2}
+  - {fileID: 11400000, guid: 2b16665a1e857be4f834d536e818f2e8, type: 2}
+  - {fileID: 11400000, guid: 6d0def069473cf74e94cd067a84393b2, type: 2}
+  - {fileID: 11400000, guid: 97bbc722571fe7947aaf6b67b743ae8b, type: 2}
+  - {fileID: 11400000, guid: 1ad4ffab03f3b2949aa88f4ca0455ae5, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

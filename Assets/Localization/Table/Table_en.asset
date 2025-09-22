@@ -1,0 +1,1908 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Table_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: cb2fffb3cce509d4e9d8318c701d85b8, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 0
+  m_TableData:
+  - m_Id: 16935452672
+    m_Localized: Ability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568933081088
+    m_Localized: ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664000
+    m_Localized: MAX HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664001
+    m_Localized: MAX SP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664002
+    m_Localized: Skill ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664003
+    m_Localized: CRIT DMG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664004
+    m_Localized: DMG Res.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664005
+    m_Localized: CRIT Rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664006
+    m_Localized: Increase ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664007
+    m_Localized: Increase MAX HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664008
+    m_Localized: Increase Skill ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664009
+    m_Localized: Increase ASPD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664010
+    m_Localized: MSPD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664011
+    m_Localized: DMG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664012
+    m_Localized: Skill DMG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750804363558912
+    m_Localized: Status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750819026845696
+    m_Localized: Inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750832574447616
+    m_Localized: Skill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750843135705088
+    m_Localized: Summon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70751048723709952
+    m_Localized: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70751383089430528
+    m_Localized: GUEST LOGIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70933411881664512
+    m_Localized: Enhance ATK Lv. 1\n<color=green>Increase</color> <color=green>ATK</color>
+      by <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 70935924978597888
+    m_Localized: Enhance Max HP Lv. 1\n<color=green>Increase</color> <color=green>Max
+      HP </color> by <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 70936160966918144
+    m_Localized: Enhance Max SP Lv. 1\n<color=green>Increase</color> <color=green>Max
+      SP </color> by <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 70936385827749888
+    m_Localized: Enhance Skill ATK Lv. 1\n<color=green>Increase</color> <color=green>Skill
+      ATK</color> by <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 70936579461988352
+    m_Localized: Enhance CRIT DMG Lv. 1\n<color=green>Increase</color> <color=green>CRIT
+      DMG</color> by <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 70936764091056128
+    m_Localized: Enhance DEF Lv. 1\n<color=green>Increase</color> <color=green>DEF</color>
+      by <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 70959807567872000
+    m_Localized: Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70960572738945024
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70961123434283008
+    m_Localized: ALL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70962848044007424
+    m_Localized: Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70962904432230400
+    m_Localized: Hat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70963001152880640
+    m_Localized: Top
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70963174297944064
+    m_Localized: Bottom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70963303314735104
+    m_Localized: Shoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70970864885678080
+    m_Localized: LV {upgrade}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 70977959295041536
+    m_Localized: Equip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71007402646421504
+    m_Localized: Unequip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71016289957167104
+    m_Localized: Enhance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71026765759889408
+    m_Localized: Revive in the Village
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71026924103254016
+    m_Localized: "Revive here\n <sprite=0> - 100"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71150108311928832
+    m_Localized: <sprite name=part_weapon> Insufficient Weapon Parts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71150556339093504
+    m_Localized: <sprite name=part_cloth> Insufficient Armor Parts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71151754135846912
+    m_Localized: <sprite name=dia> Insufficient Diamonds.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71152655357558784
+    m_Localized: <sprite name=exp> Insufficient EXP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71153011302973440
+    m_Localized: You must select a target.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71153209383174144
+    m_Localized: Cannot use with current weapon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71153346432057344
+    m_Localized: Unavailable during cooldown.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71153749978628096
+    m_Localized: You must complete the previous area.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71154556086108160
+    m_Localized: '[{name}]<#FFFFFF> has been opened.'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 71349711439249408
+    m_Localized: Active
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71349770734125056
+    m_Localized: Passive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71400742994952192
+    m_Localized: "SP: <color=green>{sp}</color>\n Cast: <color=green>{usingTime}</color>s\nCooldown:
+      <color=green>{coolTime}</color>s"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 71456023586127872
+    m_Localized: DMG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71456919191666688
+    m_Localized: HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71456954314768384
+    m_Localized: Lost HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71511405968867328
+    m_Localized: <sprite=3> Insufficient Gold.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71517221677547520
+    m_Localized: Insufficient Skills.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71737117061529600
+    m_Localized: Mission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71738085908004864
+    m_Localized: Summon {value} time(s)
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 71748832142671872
+    m_Localized: Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71748884340785152
+    m_Localized: Hat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71748993463992320
+    m_Localized: Top
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71749031707656192
+    m_Localized: Bottom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71749098178985984
+    m_Localized: Shoes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71754419056263168
+    m_Localized: Receive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71754707636961280
+    m_Localized: Skip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71760530064916480
+    m_Localized: Chain Summon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71780425586556928
+    m_Localized: Go to town
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72045778539495424
+    m_Localized: Summon Boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72046371609886720
+    m_Localized: Defeated Enemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72194091062509568
+    m_Localized: Mission Success
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72201866907860992
+    m_Localized: Mission Failed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72208786200838144
+    m_Localized: Acquired Loot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72228713808904192
+    m_Localized: Re-enter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72250482322161664
+    m_Localized: <sprite=8> Insufficient Night Patrol Ticket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72250859461394432
+    m_Localized: <sprite=9> Insufficient Night Defense Ticket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72277720446910464
+    m_Localized: Night Patrol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72277825895907328
+    m_Localized: Night Defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72286112284524544
+    m_Localized: <color=white>Level</color> {level}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 72294025182953472
+    m_Localized: Enter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72439950496874496
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72448703380176896
+    m_Localized: Remaining Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72581558991175680
+    m_Localized: Acquire active skills based on the number of enemies you killed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72582864657039360
+    m_Localized: Possible Loot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72625423123070976
+    m_Localized: Insufficient Items.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72626260394229760
+    m_Localized: Upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72629881341067264
+    m_Localized: Upgrade All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72791401643491328
+    m_Localized: '[{name}]<#FFFFFF> obtained.'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 72930815023628288
+    m_Localized: Pet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72957631729876992
+    m_Localized: Pick up items automatically
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72958591717982208
+    m_Localized: Purchase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72973119767822336
+    m_Localized: Summoning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72996707765960704
+    m_Localized: Mail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73231751759642624
+    m_Localized: Shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73299181596950528
+    m_Localized: Enter your nickname.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73299527715110912
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73312651914625024
+    m_Localized: Quest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73317229481541632
+    m_Localized: Eliminate Enemy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73317436210397184
+    m_Localized: Pick Up Item
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73325132561104896
+    m_Localized: Clear Night Patrol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73325327084535808
+    m_Localized: Complete Night Defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73326107413823488
+    m_Localized: Enhance Ability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73329159000670208
+    m_Localized: Acquire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73356436816117760
+    m_Localized: Summoning now.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73362801450139648
+    m_Localized: Google Account Link
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73372969919430656
+    m_Localized: Beginner Equipment Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73375974597181440
+    m_Localized: Beginner Weapon Set
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73388484918362112
+    m_Localized: Probability Table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 76033514535813120
+    m_Localized: Go to town
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82933869374767104
+    m_Localized: Insufficient SP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82936852997111808
+    m_Localized: Enhance HP Recovery Lv. 1\n<color=green>Increase</color> <color=green>HP
+      Recovery</color> by <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 82938193169514496
+    m_Localized: HP Recovery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82975004109471744
+    m_Localized: Melee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82975190126854144
+    m_Localized: Pistol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82975217402413056
+    m_Localized: Rifle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83331065681182720
+    m_Localized: Master
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83331130101497856
+    m_Localized: BGM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83331172707237888
+    m_Localized: SFX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83332217596444672
+    m_Localized: Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84063360993837056
+    m_Localized: SP Recovery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85863218327486464
+    m_Localized: LV {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 86144099776626688
+    m_Localized: Unacquired
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86148968734425088
+    m_Localized: View Unobtained
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86203964817571840
+    m_Localized: It's too far away.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86203934979293184
+    m_Localized: It's too close.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86228617791438848
+    m_Localized: Range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86228655330459648
+    m_Localized: Unlimited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86235001266274304
+    m_Localized: "SP: <color=green>{sp}</color>\n Cast: <color=green>{usingTime}</color>s\nCooldown:
+      <color=green>{coolTime}</color>s:\n Range: {maxRange}M"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 86235622123929600
+    m_Localized: "SP: <color=green>{sp}</color>\n Cast: <color=green>{usingTime}</color>s\nCooldown:
+      <color=green>{coolTime}</color>s:\n Range: {minRange}M ~"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 86239132286615552
+    m_Localized: "SP: <color=green>{sp}</color>\n Cast: <color=green>{usingTime}</color>s\nCooldown:
+      <color=green>{coolTime}</color>s:\n Range: {minRange} - {maxRange}M"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 86931044580622336
+    m_Localized: Increase CRIT DMG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86931981638467584
+    m_Localized: Increase DMG Res.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106841172880556032
+    m_Localized: Increase Gold Acquisition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106849924090331136
+    m_Localized: Increase EXP Acquisition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106850049692958720
+    m_Localized: Increase Drop Rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106885574344736768
+    m_Localized: Owned Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 109068563124224000
+    m_Localized: Effect Conversion needed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 109360440453005312
+    m_Localized: Effect Conversion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 109688795870167040
+    m_Localized: Please select a Pet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 109704016017915904
+    m_Localized: <sprite=19> Insufficient Dice.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854346759585792
+    m_Localized: Weapon Enhancement Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854372965597184
+    m_Localized: Hat Enhancement Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854403005202432
+    m_Localized: Top Enhancement Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854436941316096
+    m_Localized: Bottom Enhancement Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854461398302720
+    m_Localized: Shoes Enhancement Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111171357502980096
+    m_Localized: '[Reward]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111252773586714624
+    m_Localized: Insufficient Level.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111922459873755136
+    m_Localized: Overall Enhancement Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113703207652196352
+    m_Localized: <color=green>Owned</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 113703458068922368
+    m_Localized: <color=purple>Summoning</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 113705433971982336
+    m_Localized: <color=red>Unacquired</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 114135846624018432
+    m_Localized: Revive in the previous area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 115936242518884352
+    m_Localized: Mission Complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116649199825293312
+    m_Localized: Chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116651398252957696
+    m_Localized: Send
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121006699697639424
+    m_Localized: Forced Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121013333425623040
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127513758211477504
+    m_Localized: Ranking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127518601357529088
+    m_Localized: Mining Mission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127518712691134464
+    m_Localized: Boss Rush
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129365149318090752
+    m_Localized: Secure the area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129687024875311104
+    m_Localized: Success Reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129698354592190464
+    m_Localized: <color=green>Successfully secured the area</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129700102765514752
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129702561667846144
+    m_Localized: Secure the next area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131479138336477184
+    m_Localized: <color=red>Failed to secure the area</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131528820051906560
+    m_Localized: Go back to the previous area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132545923051655168
+    m_Localized: Sweep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132555971261861888
+    m_Localized: No record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132557259626221568
+    m_Localized: Best Record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132557882908184576
+    m_Localized: WAVE {wave}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 134789965365874688
+    m_Localized: Player Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136215927802531840
+    m_Localized: Weapon Summon Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136219400166150144
+    m_Localized: Hat Summon Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136219864890839040
+    m_Localized: Top Summon Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136220082860429312
+    m_Localized: Bottom Summon Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136220324066463744
+    m_Localized: Shoes Summon Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 139517222428839936
+    m_Localized: '{count} <sprite name=part_weapon> Weapon Part(s) acquired.'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 140227234839105536
+    m_Localized: Enter the next level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 143793413134454784
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 143793551898808320
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 143799428798189568
+    m_Localized: "You're currently <color=red>on a mission.</color>\n \n Do you still
+      want to leave?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 146723754014904320
+    m_Localized: <sprite=10> Insufficient Mining Mission Ticket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 146723781097525248
+    m_Localized: <sprite=11> Insufficient World Raid Ticket.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147086954996666368
+    m_Localized: 'Total <sprite=3> acquisition: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 147102031049101312
+    m_Localized: <sprite=3> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 147482634584035328
+    m_Localized: World Raid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147494540925440000
+    m_Localized: 'Total DMG: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 151418388569886720
+    m_Localized: 'Cumulative DMG: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 152544737623773184
+    m_Localized: Repeat Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152544854934261760
+    m_Localized: Breakthrough Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152550542402097152
+    m_Localized: Enter Breakthrough Mode.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152550727811305472
+    m_Localized: Exit Breakthrough Mode.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152897689278451712
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155069933794594816
+    m_Localized: Date changes at midnight.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155077696583077888
+    m_Localized: Repeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155077765575184384
+    m_Localized: Daily
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155100068639903744
+    m_Localized: Obtain All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420779472457728
+    m_Localized: Enhance Equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420835860680704
+    m_Localized: Enhance Active Skill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420932950429696
+    m_Localized: Secure Area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420983642787840
+    m_Localized: Level Up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421032879722496
+    m_Localized: Play for Certain Time (Minutes)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421080245997568
+    m_Localized: Complete All Daily Quests
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421158855643136
+    m_Localized: Upgrade Equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421217500401664
+    m_Localized: Summon Equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156462676890587136
+    m_Localized: Complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156462699749543936
+    m_Localized: Complete all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156470175601496064
+    m_Localized: "Up to 2 free tickets are provided daily.\n Current free tickets:
+      {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 159772514760495104
+    m_Localized: Acquired List
+    m_Metadata:
+      m_Items: []
+  - m_Id: 162295980298571776
+    m_Localized: Skin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 162314165622116352
+    m_Localized: <color=orange>Skin</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 162353593967153152
+    m_Localized: Equipment Effect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164146523698597888
+    m_Localized: Collection
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164182038405562368
+    m_Localized: Collect the list below.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164507187927552000
+    m_Localized: Obtain this skin upon clearing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164512838397431808
+    m_Localized: <#FFFFFF><sprite=19> <#FFA500>{count}<#FFFFFF> Dice obtained.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 164922865582981120
+    m_Localized: Learn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164923925231943680
+    m_Localized: Level Up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164950848234438656
+    m_Localized: Current Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164950878085300224
+    m_Localized: Next Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164951462557368320
+    m_Localized: Max Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164983304006254592
+    m_Localized: You need to learn the previous passive.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164986387666944000
+    m_Localized: Reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164987414097018880
+    m_Localized: Additional Melee ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164987489695154176
+    m_Localized: Additional Ranged ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164987526571474944
+    m_Localized: Additional Ammo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164993474761441280
+    m_Localized: Additional Ranged ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164993444314988544
+    m_Localized: Additional Melee ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169152294823890944
+    m_Localized: Sleep Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169177974001340416
+    m_Localized: "[Sleep Mode]\n Touch screen for 3s to exit Sleep Mode."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169925603941388288
+    m_Localized: All Types
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170277927410962432
+    m_Localized: Equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170290381708824576
+    m_Localized: Skill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170294435780464640
+    m_Localized: Skill Summon Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170324944405368832
+    m_Localized: <sprite name=item_summon_token> Insufficient Equipment Summon Tokens.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170325206540980224
+    m_Localized: <sprite name=skill_summon_token> Insufficient Skill Summon Tokens.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 171689927898796032
+    m_Localized: Available to Learn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 171724541690351616
+    m_Localized: Nothing to reset.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172057865189298176
+    m_Localized: <#FFFFFF><sprite=20> <#FFA500>{count}<#FFFFFF> Equipment Summon
+      Token(s) obtained.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 172058451850792960
+    m_Localized: <#FFFFFF><sprite=21> <#FFA500>{count}<#FFFFFF> Equipment Summon
+      Token(s) obtained.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 172833673126318080
+    m_Localized: No changeable effects.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182618473664057344
+    m_Localized: Until {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 186583059152998400
+    m_Localized: '{hour}h {min}m'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 191789816611573760
+    m_Localized: "Pass Reward\n \uFF046.5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193269434522767360
+    m_Localized: <sprite=32> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 193269490223124480
+    m_Localized: <sprite=32> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 193269491737268224
+    m_Localized: <sprite=32> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 193284726783184896
+    m_Localized: '[Summon Effect]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193818757677420544
+    m_Localized: '{value} Star'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 193699081148403712
+    m_Localized: Rank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197773379932753920
+    m_Localized: "Version Check Failed\n Please send an inquiry to devs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 198556520213614592
+    m_Localized: 1st Time Free
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197160872062980096
+    m_Localized: Insufficient SP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195971711578640384
+    m_Localized: "Network Error.\n Please send an inquiry to the devs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195071138503299072
+    m_Localized: Text Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195070890926116864
+    m_Localized: EXP Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195070875482689536
+    m_Localized: Gold Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195070839113879552
+    m_Localized: DMG Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 194690229300072448
+    m_Localized: "There is an update.\n Do you want to update now?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 194685679054852096
+    m_Localized: Later
+    m_Metadata:
+      m_Items: []
+  - m_Id: 194490630157340672
+    m_Localized: The ad is not ready yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193822898223026176
+    m_Localized: Level Probability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193736362106261504
+    m_Localized: "Once you claim the item, the item is considered used and <color=red>cancellation
+      may be impossible.</color>\n Do you want to claim the item(s)?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193733563209453568
+    m_Localized: You cannot claim multiple paid products at once.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193730720024989696
+    m_Localized: Product
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193703694870220800
+    m_Localized: Up to 2 Free Tickets are provided per day.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193275927380856832
+    m_Localized: <sprite=32> Insufficient Event Tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193275926311309312
+    m_Localized: <sprite=32> Insufficient Event Tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193275923098472448
+    m_Localized: <sprite=32> Insufficient Event Tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193194541600968704
+    m_Localized: Lounge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193092272100446208
+    m_Localized: Coupon used (Please check mail.)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193087185403744256
+    m_Localized: Coupon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193070488328310784
+    m_Localized: Enter the coupon code.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192538559761846272
+    m_Localized: This account is logged in on another device.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192538404853616640
+    m_Localized: Server connection lost.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192535443222007808
+    m_Localized: Go to Store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192534489525358592
+    m_Localized: "There is a new version of the game.\n Please install the update
+      from the store!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192529698191544320
+    m_Localized: Your account has been banned.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192470996751192064
+    m_Localized: HP-Based ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192470897035808768
+    m_Localized: DMG Res.-Based ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192418040194502656
+    m_Localized: Hit to Recover HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192012300258611200
+    m_Localized: "[Cumulative Skill Level Pass {series}] Get rewards for your Total
+      Active Skill Levels.\n Purchase the Pass and get additional rewards."
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 192012299507830784
+    m_Localized: "[Stage Pass {series}] Get rewards for your Stage Progress.\n Purchase
+      the Pass and get additional rewards."
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 192012154762399744
+    m_Localized: "[Level Pass {series}] Increase Player Level to get rewards.\n Purchase
+      the Pass and get additional rewards."
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 192012041453277184
+    m_Localized: 'Current Cumulative Skill Level: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 192012040530530304
+    m_Localized: 'Current Stage: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 192011949094703104
+    m_Localized: 'Current Level: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 190540751743717376
+    m_Localized: "<sprite=15>\n <color=#00FFB6>Cumulative Skill Level Pass{series}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 190540737776685056
+    m_Localized: "<sprite=30>\n <color=#FF9D00>Stage Pass{series}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 190540644898017280
+    m_Localized: "<sprite=29>\n <color=#92FF00>Level Pass{series}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 190321014904426496
+    m_Localized: Pass Reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190320965520691200
+    m_Localized: Free Reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190248138792734720
+    m_Localized: Pass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190211481393664000
+    m_Localized: Recovery Skill Condition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190202063251804160
+    m_Localized: You have enough HP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 189525605084794880
+    m_Localized: 'CRIT Rate: {criticalRate}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525566157459456
+    m_Localized: 'Additional Ammo: {moreAmmo}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525527188180992
+    m_Localized: 'Additional Ranged ATK: {rangeAtt}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525476718120960
+    m_Localized: 'Additional Melee ATK: {closeAtt}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525443549564928
+    m_Localized: 'Skill ATK: {sat}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525378693042176
+    m_Localized: 'DEF: {def}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525343033069568
+    m_Localized: 'CRIT DMG: {cat}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525293301207040
+    m_Localized: 'SP Recovery: {rsp}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525216193122304
+    m_Localized: 'Max SP: {msp}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525167644053504
+    m_Localized: 'HP Recovery: {rhp}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189525113382342656
+    m_Localized: 'Max HP: {mhp}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189523504862564352
+    m_Localized: 'ATK: {att}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 189512002109673472
+    m_Localized: Detail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 187812649145962496
+    m_Localized: '[Repeated Quest]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 187812617588019200
+    m_Localized: '[Daily Quest]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 187024702578593792
+    m_Localized: '{day}d'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 187018576550137856
+    m_Localized: Attendance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186951836625506304
+    m_Localized: Receive x1.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186948341528760320
+    m_Localized: "<sprite=23>\n Receive x1.5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186948285559967744
+    m_Localized: Receive Rewards
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186699810154975232
+    m_Localized: Use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186699714013138944
+    m_Localized: Use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186682205792866304
+    m_Localized: Storage is empty.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186673634178994176
+    m_Localized: Storage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186661801938358272
+    m_Localized: Min
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186661752294576128
+    m_Localized: Max
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186583113779613696
+    m_Localized: (12h Max)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186582995844173824
+    m_Localized: Offline Reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186303194185043968
+    m_Localized: <sprite=22> Insufficient Mileage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177147018595766272
+    m_Localized: Fight in close range with melee weapons.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177157451343958016
+    m_Localized: 'Selected Style: <color=green>{value}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 177157549205458944
+    m_Localized: You have to select a combat style.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 179337746474307584
+    m_Localized: Staff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181508700906426368
+    m_Localized: Failed to load (guest_login_fail)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181521592527589376
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181525925801463808
+    m_Localized: Tap anywhere.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181529967416020992
+    m_Localized: "Server closed.\n Please check the notice on our Lounge!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181813999424999424
+    m_Localized: There's an existing Google account.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181910510632669184
+    m_Localized: Delete existing account
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181910573710807040
+    m_Localized: Link existing account
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181914243391262720
+    m_Localized: Please restart the game to link your account.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182605169419849728
+    m_Localized: Claim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182605203817336832
+    m_Localized: Claim All
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183667691526787072
+    m_Localized: There's no mail to claim.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183667989825687552
+    m_Localized: There's no skin available.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183715001929535488
+    m_Localized: Diamond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183715031356772352
+    m_Localized: Package
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183732053977305088
+    m_Localized: Purchased (Please check mail)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184085201392734208
+    m_Localized: Special Price
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184085368502194176
+    m_Localized: Event
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184482447158382592
+    m_Localized: every {day} day(s) {limit}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 184490140807958528
+    m_Localized: '{limit} per account'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 184490225369321472
+    m_Localized: "Can be purchased again\n in {day}d {time}"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 184491745745801216
+    m_Localized: Purchased
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184844206411059200
+    m_Localized: You can cancel the purchase within 7 days. (Cannot be canceled if
+      the item was claimed from mail or used)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184856818200842240
+    m_Localized: '{day}d {time} left'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 184862702733856768
+    m_Localized: Not on sale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185214197505429504
+    m_Localized: My Rank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185532787244896256
+    m_Localized: Ad Buff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185533107471618048
+    m_Localized: Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185533411629961216
+    m_Localized: "Receive buffs by watching an ad.\n (Purchase Ad Removal for unlimited
+      buffs)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185590956058972160
+    m_Localized: ATK Buff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185591037235531776
+    m_Localized: Skill ATK Buff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185591070282452992
+    m_Localized: Gold Acquisition Buff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185591076922036224
+    m_Localized: EXP Buff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601565387362304
+    m_Localized: Increase ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601671914295296
+    m_Localized: Increase Skill ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601678826508288
+    m_Localized: Increase Gold Acquisition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601683255693312
+    m_Localized: Increase EXP Acquisition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185817534227517440
+    m_Localized: <sprite=23>Watch Ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186213504366907392
+    m_Localized: Show all
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186218191807811584
+    m_Localized: Ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186288925024423936
+    m_Localized: Free
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186289837675614208
+    m_Localized: <sprite=0> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 186290020576628736
+    m_Localized: <sprite=3> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 186290043158761472
+    m_Localized: <sprite=22> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 186298017931563008
+    m_Localized: Mileage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186298047023255552
+    m_Localized: General
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146865604333568
+    m_Localized: Close Combat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146833434021888
+    m_Localized: Ranged battle with engineering and psychic powers.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146331606519808
+    m_Localized: Psychic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146210986725376
+    m_Localized: With guns as the main weapon, you fight from distance.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146184197705728
+    m_Localized: Modern Warfare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177135173461839872
+    m_Localized: You can always change your combat style by using a different weapon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177135125676134400
+    m_Localized: Select Battle Style
+    m_Metadata:
+      m_Items: []
+  - m_Id: 199609610182299648
+    m_Localized: Skill Pickup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 199938991765295104
+    m_Localized: Save and exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 199975944648888320
+    m_Localized: Try again to save and exit the game.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200023188207013888
+    m_Localized: Insufficient Skill Summon Level. (Lv.2 or higher required.)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200042979420508160
+    m_Localized: It's not a pickup period yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200098557245231104
+    m_Localized: Pickup List
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200184663471001600
+    m_Localized: Max Level Reached.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201460014281101312
+    m_Localized: You might change a <color=#001270>Max Grade</color> Stat. Do you
+      still want to change?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201475527073828864
+    m_Localized: Summon Skill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202500777421017088
+    m_Localized: New Account Attendance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202548016742895616
+    m_Localized: Special Attendance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202607010173915136
+    m_Localized: Insufficient PP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 203329808324333568
+    m_Localized: Raid Being Tallied
+    m_Metadata:
+      m_Items: []
+  - m_Id: 203374078527770624
+    m_Localized: Rank and Score are refreshed every minute.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205091360010375168
+    m_Localized: DMG Res. Rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205781241283973120
+    m_Localized: <sprite=33> Insufficient Relics.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205803613126889472
+    m_Localized: Relic Store
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205820851569528832
+    m_Localized: <sprite=33> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 205893133524504576
+    m_Localized: 2nd to 3rd place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893075538251776
+    m_Localized: 1st place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893324616994816
+    m_Localized: 4th to 10th place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893377851101184
+    m_Localized: 11th to 1000th place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893445404561408
+    m_Localized: Basic Reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 207236046489620480
+    m_Localized: CP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 207251360644304896
+    m_Localized: '<color=green>CP Increase</color> : <color=#FFCF00>{value}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 207256657593077760
+    m_Localized: '<color=red>CP Decrease</color> : <color=#FFCF00>{value}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 208325577938800640
+    m_Localized: Equip Now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 208325655541813248
+    m_Localized: Obtain Better Equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 209766055246794752
+    m_Localized: Armor Pierce Rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 209801271164243968
+    m_Localized: Auto Run
+    m_Metadata:
+      m_Items: []
+  - m_Id: 215542977604063232
+    m_Localized: "Raid Ended\n Restart in {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 215572014602883072
+    m_Localized: "{day}d {time}\n until Raid ends"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 215584904609239040
+    m_Localized: Better Equipment Recommended
+    m_Metadata:
+      m_Items: []
+  - m_Id: 215937445524115456
+    m_Localized: "{day}d {time}\n until Arena ends"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 215937368512499712
+    m_Localized: My Grade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 215937566936633344
+    m_Localized: "Arena Ended\n Restart in {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 215947816834142208
+    m_Localized: Arena
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218838048571101184
+    m_Localized: Victory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218838084478537728
+    m_Localized: Defeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218838120419528704
+    m_Localized: Draw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219591593339621376
+    m_Localized: Basic Victory Reward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219614463704928256
+    m_Localized: 'Current Arena Score: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 219630403481997312
+    m_Localized: '{value} pts'
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 219647309681233920
+    m_Localized: 11th to 100th place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219647345257320448
+    m_Localized: 101st to 1000th place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219651660671848448
+    m_Localized: <sprite=12> Insufficient Arena Tickets.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220999225325621248
+    m_Localized: Do you want to delete your account?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220999247802896384
+    m_Localized: Account deleted.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220999266425606144
+    m_Localized: Delete account
+    m_Metadata:
+      m_Items: []
+  - m_Id: 221027433865515008
+    m_Localized: Limited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 222822389378682880
+    m_Localized: "Do you want to enhance?\n Cost: <sprite=33> 1,000"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 223520448932712448
+    m_Localized: There's an existing Game Center account.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226094337386844160
+    m_Localized: Select Gender
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226094416583692288
+    m_Localized: Female
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226094439383928832
+    m_Localized: Male
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226095784186843136
+    m_Localized: Please select a gender for your character.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255433927910199296
+    m_Localized: Lang selection
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255455644741242880
+    m_Localized: Hot time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255459891868307456
+    m_Localized: 'When you buy your first DIA
+
+      <color=#00ffc6>DIA is twice
+      as big!!</color>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255462501480370176
+    m_Localized: Skills preset to use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 256103772855177216
+    m_Localized: 'You can get buffs by watching advertisements.
+
+      (Infinite
+      application for advertisement removal purchase)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 258001209052073984
+    m_Localized: Auto
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 0
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00c0e9f18f01fc0000c02912d903fc0000c029041004fc0000c0e95e4404fc0000c069747104fc0000c029719c04fc0000c069143c23fc0000c0e926a023fc0000c0a917b1cafc0000c0e9f298aafd0000c069b768ddfe0000c0e90cd6cf000100c0a9e5649b02010080aedda0a6260100806e518ef930010080ae63240c31010080aed9465e32010080aead086232010080ae67d75e32010080ee53b1f493010080ee0577f493010080ee607df693010090eb32b1f0d6010090ebb22caaef010090ab67ce8e0a0200906b92849c0a0200902be680010c0200902bdf38f219020090abb2cbe42b020090ab0d8e77480200902b174046630200906b7fb745630200902bc488ca88020090ebc14de096020090abd686a1ae020090abce93a1ae020090eb2894a1ae0200902b1a2295b00200906b752b2aaa020090ab482b2aaa0200902b95092aaa0200906b33ef29aa0200906bfcee29aa0200906bb2d929aa020090ebdecdefa40200906b9ecaefa40200906bfeb4efa4020090eb9e8854a1020090ab8e7f54a1020090eb7b7654a1020090abbb6a54a1020090ab026354a1020090ebe85354a10200906b9b4b54a10200902b074054a10200902b132e54a10200906bc52254a10200902b231654a1020090eb9f9f52a10200906be1f97198020090ab6cc363750200902beace698f0200906b3bce708f020090abebe1708f0200902bf74bbe90020090ebcf9ed595020090ab65c9d595020090aba7ced5950200902b59f938db0200906bb2034ee00200902bfdd452e0020090eb3532c3fd020090ebe99addfd0200902b6ef629ff020090ebb2122aff020090abf0303a0c0300906b35b0480c03

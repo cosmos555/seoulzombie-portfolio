@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ConditionExplain_ko
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: 5939f1d8b27b30a4c8e0f97ed7e1d4b1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7586037760
+    m_Localized: "\uC6D0\uAC70\uB9AC \uACF5\uACA9\uC774 \uAC00\uB2A5\uD574\uC9C4\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2273256783872
+    m_Localized: "\uC801\uC744 \uAD00\uD1B5\uD558\uB294 \uD0C4\uC54C\uC744 \uBC1C\uC0AC\uD55C\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2526311727104
+    m_Localized: "\uC18C\uD658\uBB3C\uC785\uB2C8\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2637016186880
+    m_Localized: "\uD53C\uD574\uB97C \uBC1B\uB294 \uB3D9\uC548 \uAE30\uC808\uD55C\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2800568877056
+    m_Localized: "\uC801\uC744 \uBC00\uC5B4\uB0B4\uB294 \uD0C4\uC54C\uC744 \uBC1C\uC0AC\uD55C\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2973340647424
+    m_Localized: "\uAE30\uC808\uD55C\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3188156121088
+    m_Localized: "\uD654\uC0C1\uC744 \uC785\uD788\uB294 \uD0C4\uC54C\uC744 \uBC1C\uC0AC\uD55C\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55318653874966528
+    m_Localized: "\uC801\uC744 \uB3C4\uBC1C\uD558\uACE0 \uC774\uB3D9\uC18D\uB3C4\uB97C
+      \uBE60\uB974\uAC8C \uD569\uB2C8\uB2E4."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93120908896092160
+    m_Localized: "\uC18C\uCD1D\uC744 \uC5F0\uBC1C\uB85C \uC0AC\uACA9\uD569\uB2C8\uB2E4.
+      (\uACF5\uACA9\uC18D\uB3C4\uC5D0 \uC601\uD5A5\uC744 \uBC1B\uC2B5\uB2C8\uB2E4.)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127881918156607488
+    m_Localized: "\uC7A5\uC804\uC18D\uB3C4\uAC00 \uBE68\uB77C\uC9D1\uB2C8\uB2E4."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

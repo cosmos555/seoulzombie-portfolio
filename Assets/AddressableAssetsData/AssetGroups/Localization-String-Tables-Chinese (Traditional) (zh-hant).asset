@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Chinese (Traditional) (zh-hant)
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-String-Tables-Chinese (Traditional) (zh-hant)
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 03a21de990cb9ab408a78f955f04888d
+  m_SerializeEntries:
+  - m_GUID: 34d2b05431b46eb4cb61a96d300b29f2
+    m_Address: ActiveName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76251a5fa2bb6854e9d8b97a03897508
+    m_Address: ActiveExplain_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 300727804e5d2f54fa23a15996127360
+    m_Address: ActName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0620326118784247b0673dcfb76b912
+    m_Address: ConditionExplain_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75e5f3dbf82ef714ab3ab27d4a5cf967
+    m_Address: ConditionName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8be9feab8c7406547b4c5fcb221e51cd
+    m_Address: Error_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebea5daf445ac1e418ca25f4c36ba25b
+    m_Address: ItemName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12fbd153e40b2ff48a7787066a654bd9
+    m_Address: MapGroupName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82f2d80216be8474ea1291fc2689835c
+    m_Address: MapName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25c35b0903aeb714cb82d25a119aad47
+    m_Address: MonsterName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25ea57d203bae8243a37a6072ea95714
+    m_Address: PassiveName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a779b7d049730e2408f7caad3a5812ca
+    m_Address: PetName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9eb187d527c8a1545ab7b10f8eec60f5
+    m_Address: Product_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc5159e4245fda24395dbbc2d1e91cad
+    m_Address: ProductPrice_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 820d5488f60642f419d3acf9f7658214
+    m_Address: SmallExplain_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97bbc722571fe7947aaf6b67b743ae8b
+    m_Address: Tips_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18871ec206a27304f94f751923773eff
+    m_Address: Tutorial_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d559fdb7a6fceb4aafaaf6c22aef55b
+    m_Address: UI_String_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ab3e537a5fe9a34c92a4f7d676a6c71
+    m_Address: WealthName_zh-hant
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-hant
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 6a39cff845d8a8148a9fe8b2e322033c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b74f09f1767115249839503a04000c0f, type: 2}
+    - {fileID: 11400000, guid: fc1bf9ec3a63ff348821dda02f80d614, type: 2}

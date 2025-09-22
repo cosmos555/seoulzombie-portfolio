@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: SmallExplain_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 5af949f300d2e604f9fb068d51ebd770, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10140487680
+    m_Localized: "[Gold <sprite=3>]\n Resource used to enhance items, etc. It is
+      dropped by monsters and can be obtained in Mining Missions."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3814592319488
+    m_Localized: "[Diamond <sprite=0>]\n Resource used to summon and purchase items,
+      skills, etc. You can obtain it through quests, purchases, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4183921758208
+    m_Localized: "[EXP <sprite=2>]\n Resource used to enhance your abilities. The
+      level increases based on the EXP used. It can be obtained from hunting monsters,
+      World Raid, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4646012424192
+    m_Localized: "[Weapon Part <sprite=7>]\n Resource used to enhance weapons. Obtained
+      from Night Patrol Mission."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4942994313216
+    m_Localized: "[Armor Part <sprite=6>]\n Resource used to enhance armor. Obtained
+      from Night Patrol Mission."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10267793264640
+    m_Localized: "[Patrol Mission Ticket<sprite=8>]\n Resource used to enter Night
+      Patrol Mission. You can obtain free tickets every day."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10845311176704
+    m_Localized: "[Defense Mission Ticket<sprite=9>]\n Resource used to enter Night
+      Defense Mission. You can obtain free tickets every day."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10987657465856
+    m_Localized: "[Mining Mission Ticket<sprite=10>]\n Resource used to enter Night
+      Mining Mission. You can obtain free tickets every day."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11080217366528
+    m_Localized: "[World Raid Ticket<sprite=11>]\n Resource used to enter World Raid.
+      You can obtain free tickets every day."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12016801255424
+    m_Localized: "[Dice <sprite=19>]\n Resource used to convert the effects of pets,
+      skins, etc. Obtained from quests."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13260953456640
+    m_Localized: "[Skill Summon Token <sprite=21>]\n Used to summon skills.\n Obtained
+      from Night Defense Mission. Use 100 to summon once."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12841581776896
+    m_Localized: "[Equipment Summon Token <sprite=20>]\n Used to summon equipment.
+      Use 100 to summon once."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14226138304512
+    m_Localized: "[Passive Point/PP]\n Resource used to learn or level up passive
+      skills. Obtained when the character levels up."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13403119655030784
+    m_Localized: "[Mileage <sprite=22>]\n Resource obtained by making in-app purchases.
+      There are items that can only be purchased with Mileage."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15251142739726336
+    m_Localized: "[Ad Removal <sprite=24>]\n Remove all ads."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16016136276250624
+    m_Localized: "[Dropbox 1 <sprite=25>]\n Used to obtain a random 1 or 2 Star item.
+      Obtained from Offline Reward, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340967550685184
+    m_Localized: "[Dropbox 2 <sprite=26>]\n Used to obtain a random 3 Star Level
+      1 item. Obtained from Offline Reward, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340991990894592
+    m_Localized: "[Dropbox 3 <sprite=27>]\n Used to obtain a random 4 Star Level
+      1 item. Obtained from Offline Reward, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340996017426432
+    m_Localized: "[Dropbox 4 <sprite=28>]\n Used to obtain a random 5 Star Level
+      1 item. Obtained from Offline Reward, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22605521591439360
+    m_Localized: "[Event Ticket <sprite=32>]\n Used to purchase Event Items. Obtain
+      one every time you clear a Mission."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29442911941398528
+    m_Localized: Chance to obtain skills in the list increases by <color=green>200%</color>,
+      and reward gauge <color=green>goes up</color> upon summoning. When the gauge
+      is full, you can receive <color=green>one of the skills in the list</color>.
+      However, if you summon one of the skills in the list, the gauge <color=red>resets</color>
+      and the Token becomes useless.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32699550286974976
+    m_Localized: "[World Raid]\n World Raid is open until every Sunday at midnight,
+      and starts again on Monday at noon. Rewards are available to claim when the
+      Raid starts again."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34764191485890560
+    m_Localized: "[Fever Time]\n 150% EXP and Gold Acquisition for 2 hours from noon
+      and 6pm (Mining, Raid, Offline Rewards are not included)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35114319996489728
+    m_Localized: "[Relic<sprite=33>]\n Resource obtained from Ranking Reward, etc.
+      Can be used to enhance skins or at the Relic Shop."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48932812571250688
+    m_Localized: "[Arena Ticket<sprite=12>]\n Resource used to enter Arena. You can
+      obtain free tickets every day."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48935139562721280
+    m_Localized: "[Arena]\n Arena is open until every Sunday at midnight, and starts
+      again on Monday at noon. Rewards are available to claim when the Raid starts
+      again."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,294 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tutorial_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: c139ba87faba85e4e8c4adda82576da4, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 0
+  m_TableData:
+  - m_Id: 10211672064
+    m_Localized: <color=orange>Tap here!</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 3440590307328
+    m_Localized: '[Guide quest]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66761377038336
+    m_Localized: Tap <color=orange>Inventory</color> to <color=orange>wear</color>
+      <color=orange>all equipment</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 386711832608768
+    m_Localized: Tap <color=orange>Skill</color> to equip the available skills to
+      the <color=orange>quick slot</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 386756413865984
+    m_Localized: Tap <color=orange>Pet</color> to <color=orange>purchase and summon</color>
+      <color=orange>Cat</color> pets.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 394866935316480
+    m_Localized: Tap <color=orange>AUTO</color> on the bottom right to <color=orange>prepare
+      for battle.</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 396110768750592
+    m_Localized: Tap <color=orange>Breakthrough Mode</color> to enter the <color=orange>battle</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 402112322846720
+    m_Localized: <color=orange>Kill</color> enemies <color=orange>50</color> times.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 436272915660800
+    m_Localized: <color=orange>Eliminate</color> the <color=orange>Boss</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 457478586875904
+    m_Localized: Try <color=orange>summoning a weapon</color> by tapping the <color=orange>Summon</color>
+      button.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 458189445906432
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>ATK
+      Lv.15 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 459324663644160
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>Skill
+      ATK Lv.15 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 462862689091584
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>MAX
+      HP Lv.15 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 808942391902208
+    m_Localized: Tap the <color=orange>Mission</color> button and challenge <color=orange>Night
+      Patrol</color> once.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 808984641126400
+    m_Localized: Tap the <color=orange>Inventory</color> button and try <color=orange>enhancing</color>
+      any <color=orange>weapon.</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 810491960737792
+    m_Localized: Tap the <color=orange>Mission</color> button and challenge <color=orange>Night
+      Defense </color> once.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 60874104674947072
+    m_Localized: Try <color=orange>summoning a skill</color> by tapping the <color=orange>Summon</color>
+      button.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 60874334510223360
+    m_Localized: Tap the <color=orange>Skill button</color> and <color=orange>enhance</color>
+      any <color=orange>skill</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 60875362613825536
+    m_Localized: <color=orange>Reach</color> <color=orange>Gwanghwamun 6</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 60875857520726016
+    m_Localized: <color=orange>Kill</color> enemies <color=orange>500</color> times.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121580236800
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>ATK
+      Lv.25 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 60881466446024704
+    m_Localized: <color=orange>Reach</color> the <color=orange>School</color>
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121580236801
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>Skill
+      ATK Lv.25 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121580236802
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>MAX
+      HP Lv.25 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431104
+    m_Localized: <color=orange>Kill</color> enemies <color=orange>500</color> times.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431105
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>ATK
+      Lv.40 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431106
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>Skill
+      ATK Lv.40 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431107
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>MAX
+      HP Lv.40 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431108
+    m_Localized: <color=orange>Kill</color> enemies <color=orange>500</color> times.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431109
+    m_Localized: <color=orange>Reach</color> the <color=orange>Bukhansan Mountain</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431110
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>ATK
+      Lv.60 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431111
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>Skill
+      ATK Lv.60 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431112
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>MAX
+      HP Lv.60 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431113
+    m_Localized: <color=orange>Kill</color> enemies <color=orange>500</color> times.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431114
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>ATK
+      Lv.80 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431115
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>Skill
+      ATK Lv.80 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431116
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>MAX
+      HP Lv.80 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431117
+    m_Localized: <color=orange>Kill</color> enemies <color=orange>500</color> times.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431118
+    m_Localized: <color=orange>Reach</color> the <color=orange>City Hall Square</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431119
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>ATK
+      Lv.100 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431120
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>Skill
+      ATK Lv.100 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431121
+    m_Localized: Tap the <color=orange>Status</color> button and reach <color=orange>MAX
+      HP Lv.100 or higher</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65254121584431122
+    m_Localized: Tap the <color=orange>Mission</color> button and challenge <color=orange>Mining
+      Mission</color> once.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 65430481380544512
+    m_Localized: Learn <color=orange>Enhance Stamina</color> from <color=orange>Skill</color>
+      > <color=orange>Passive</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 85406754840219648
+    m_Localized: <color=orange>Complete</color> <color=orange>all daily quests</color>
+      by tapping the <color=orange>Quest</color> button.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 85406752126504960
+    m_Localized: <color=orange>Change</color> your <color=orange>nickname</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  - m_Id: 87404194053197824
+    m_Localized: <color=orange>Use</color> all <color=orange>1st time free</color>
+      <color=orange>Ad Buffs</color>.
+    m_Metadata:
+      m_Items:
+      - rid: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 0
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00c02918b83c000000c0a9600200000000c0695db65f010000c0a9bec05f010000c0691f2167010000c0a9b94268010000c02912b86d010000c0a90813a0010000c029b4c98c010000c0298bb8a0010000c069dbc0a1010000c0299ef8a4010000c0e993badf020000c0296ac4df020000c0695d23e1020000902bf9ac44d80000906b7ce244d80000902bdcd145d8000090eb164546d80000906b98724bd8000090eb045f4bd80000902b4c854dd8000090eb2047d4e7000190eb2047d4e7000290eb2047d4e70000902b2147d4e70001902b2147d4e70002902b2147d4e70003902b2147d4e70000902b07da5ee80012902b2147d4e70011902b2147d4e70010902b2147d4e7000f902b2147d4e7000e902b2147d4e7000d902b2147d4e7000c902b2147d4e7000b902b2147d4e7000a902b2147d4e70009902b2147d4e70008902b2147d4e70007902b2147d4e70006902b2147d4e70005902b2147d4e70004902b2147d4e70000902b18ad74e8000090eb11fd6c2f010090abb3fd6c2f0100906bc2a6853601

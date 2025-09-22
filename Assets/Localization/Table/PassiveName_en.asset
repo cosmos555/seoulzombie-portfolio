@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: PassiveName_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 640e3cc4d8acd49489badb0d1008d187, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8529756160
+    m_Localized: Enhance Stamina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52964212736
+    m_Localized: Enhance Muscle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59742208000
+    m_Localized: Firearm Training
+    m_Metadata:
+      m_Items: []
+  - m_Id: 66306293760
+    m_Localized: Enhance Technology
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72039907328
+    m_Localized: New Material
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81409982464
+    m_Localized: Attack Assistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 89442074624
+    m_Localized: Modify Magazine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 97599995904
+    m_Localized: Enhance DNA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105208463360
+    m_Localized: Robotic Arm Technology
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111093071872
+    m_Localized: Booster Drug
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121503334400
+    m_Localized: Anatomy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132421107712
+    m_Localized: Concentration Training
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140201541632
+    m_Localized: Close Combat Skill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 148137164800
+    m_Localized: Military Training
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155154235392
+    m_Localized: Maximizing Device
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460857838145536
+    m_Localized: Enhance CRIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460859050299392
+    m_Localized: Enhance ATK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460860140818432
+    m_Localized: Motivate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460861092925440
+    m_Localized: Recycle Energy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27460864326733824
+    m_Localized: Modify Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467631546830848
+    m_Localized: Meditate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467633245523968
+    m_Localized: Electric Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467634973577216
+    m_Localized: Psychic Influence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469838195331072
+    m_Localized: Absorb Vitality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469839256489984
+    m_Localized: Detailed Modification
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469840485421056
+    m_Localized: Electric Control
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27469841743712256
+    m_Localized: Implant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489665387565056
+    m_Localized: Enhance Muscle +
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489666381615104
+    m_Localized: Enhance CRIT +
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489667484717056
+    m_Localized: Electric Weapon +
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27489668592013312
+    m_Localized: Maximizing Device +
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495770926845952
+    m_Localized: Enhance Psionics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495771916701696
+    m_Localized: Special Fiber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27495772906557440
+    m_Localized: Enhance HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498160539275264
+    m_Localized: Spiritual Training
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498161378136064
+    m_Localized: Technological Evolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498162376380416
+    m_Localized: Countless Deaths
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498163315904512
+    m_Localized: Strange Cube
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27498164419006464
+    m_Localized: Deforming Technology
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

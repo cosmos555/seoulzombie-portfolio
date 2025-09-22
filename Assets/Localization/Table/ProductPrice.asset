@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: ProductPrice
+  m_EditorClassIdentifier: 
+  m_SharedTableData: {fileID: 11400000, guid: deaaeff19d6ebd5488ba76fbff73957e, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: 7676ccc6275938540adbe6217caa2238, type: 2}
+  - {fileID: 11400000, guid: 6dbe92f3658b15c47a1071ee87d44c38, type: 2}
+  - {fileID: 11400000, guid: ea42458f7afee0a488ed747c7d7283e7, type: 2}
+  - {fileID: 11400000, guid: cc5159e4245fda24395dbbc2d1e91cad, type: 2}
+  - {fileID: 11400000, guid: d64e5ced7df6b6045a9f8d832b0a1088, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

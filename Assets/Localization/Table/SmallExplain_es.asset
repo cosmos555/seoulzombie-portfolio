@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: SmallExplain_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 5af949f300d2e604f9fb068d51ebd770, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10140487680
+    m_Localized: "[Oro <sprite=3>]\n Recurso que se usa para mejorar objetos, etc.
+      Lo sueltan los monstruos y se pueden conseguir en las Misiones de miner\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3814592319488
+    m_Localized: "[Diamante <sprite=0>]\n Recurso usado para invocar y comprar objetos,
+      habilidades, etc. Se puede conseguir en encargos, compras, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4183921758208
+    m_Localized: "[EXP <sprite=2>]\n Recurso usado para mejorar tus atributos. El
+      nivel aumenta dependiendo de la EXP usada. Se puede conseguir cazando monstruos,
+      en Incursiones de mundo, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4646012424192
+    m_Localized: "[Parte de arma <sprite=7>]\n Recurso usado para mejorar armas.
+      Se consigue en las Misiones de Patrulla nocturna."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4942994313216
+    m_Localized: "[Parte de armadura <sprite=6>]\n Recurso usado para mejorar armaduras.
+      Se consigue en las Misiones de Patrulla nocturna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10267793264640
+    m_Localized: "[Ticket de Misi\xF3n de Patrulla <sprite=8>]\n Recurso usado para
+      entrar en Misiones de Patrulla nocturna. Puedes conseguir tickets gratis cada
+      d\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10845311176704
+    m_Localized: "[Ticket de Misi\xF3n de Defensa <sprite=9>]\n Recurso usado para
+      entrar en Misiones de Defensa nocturna. Puedes conseguir tickets gratis cada
+      d\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10987657465856
+    m_Localized: "[Ticket de Misi\xF3n de Miner\xEDa <sprite=10>]\n Recurso usado
+      para entrar en Misiones de Miner\xEDa nocturna. Puedes conseguir tickets gratis
+      cada d\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11080217366528
+    m_Localized: "[Ticket de Incursi\xF3n de mundo <sprite=11>]\n Recurso usado para
+      entrar en Incursiones de mundo. Puedes conseguir tickets gratis cada d\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12016801255424
+    m_Localized: "[Dado <sprite=19>]\n Recurso usado para convertir los efectos de
+      las mascotas, aspectos, etc. Se consigue en los encargos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12841581776896
+    m_Localized: "[Ficha de invocaci\xF3n de equipo <sprite=20>]\n Se usa para invocar
+      equipo. Usa 100 para invocar una vez."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13260953456640
+    m_Localized: "[Ficha de invocaci\xF3n de habilidades <sprite=21>]\n Se usa para
+      invocar habilidades.\n Se consigue de las Misiones de Defensa nocturna. Usa
+      100 par invocar un vez."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14226138304512
+    m_Localized: "[Puntos de pasivas/PP]\n Recurso usado para aprender o subir de
+      nivel habilidades pasivas. Se consiguen cuando el personaje sube de nivel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13403119655030784
+    m_Localized: "[Millas <sprite=22>]\n Recurso conseguido al hacer comprar en la
+      aplicaci\xF3n. Hay objetos que solo se pueden comprar con Millas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15251142739726336
+    m_Localized: "[Quitar anuncios <sprite=24>]\n Quita todos los anuncios."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16016136276250624
+    m_Localized: "[Suministro 1 <sprite=25>]\n Se usa para conseguir un objeto aleatorio
+      de 1 o 2 estrellas. Se consigue con las recompensas en desconexi\xF3n, etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340967550685184
+    m_Localized: "[Suministro 2 <sprite=26>]\n Se usa para conseguir un objeto aleatorio
+      de 3 estrellas y nivel 1. Se consigue con las recompensas en desconexi\xF3n,
+      etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340991990894592
+    m_Localized: "[Suministro 3 <sprite=27>]\n Se usa para conseguir un objeto aleatorio
+      de 4 estrellas y nivel 1.Se consigue con las recompensas en desconexi\xF3n,
+      etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17340996017426432
+    m_Localized: "[Suministro 4 <sprite=28>]\n Se usa para conseguir un objeto aleatorio
+      de 5 estrellas y nivel 1. Se consigue con las recompensas en desconexi\xF3n,
+      etc."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22605521591439360
+    m_Localized: "[Ticket de evento <sprite=32>]\n Se usa para comprar objetos de
+      evento. Obtienes uno cada vez que completas una Misi\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29442911941398528
+    m_Localized: "La probabilidad de obtener habilidades de la lista aumenta un <color=green>200%</color>,
+      y el medidor de recompensa <color=green>sube</color> al invocar. Cuando el
+      medidor est\xE9 lleno, podr\xE1s recibir <color=green>una de las habilidades
+      de la lista</color>. Aunque si invocar una de las habilidades de la lista,
+      el medidor se <color=red>reiniciar\xE1</color> y las fichas se volver\xE1n
+      in\xFAtiles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32699550286974976
+    m_Localized: "[Incursi\xF3n de mundo]\n La Incursi\xF3n de mundo est\xE1 disponible
+      hasta cada Domingo a mediod\xEDa, y comienza de nuevo el Lunes a mediod\xEDa.
+      Las recompensas estar\xE1n disponibles cuando la Incursi\xF3n comience de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34764191485890560
+    m_Localized: "[Hora loca]\n 150% de adquisici\xF3n de EXP y Oro durante 2 horas
+      a partir del mediod\xEDa y las 6pm (No incluye la Miner\xEDa, Incursi\xF3n
+      y Recompensas en desconexi\xF3n)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35114319996489728
+    m_Localized: "[Reliquia <sprite=33>]\n Recurso conseguido en las Recompensas
+      de Clasificaci\xF3n, etc. Se puede usar para mejorar aspectos o en la Tienda
+      de reliquias."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48932812571250688
+    m_Localized: "[Ticket de Arena <sprite=12>]\n Recurso usado para entrar en la
+      Arena. Puedes conseguir tickets gratis cada d\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48935139562721280
+    m_Localized: "[Arena]\n La Arena est\xE1 disponible hasta cada Domingo a mediod\xEDa,
+      y comienza de nuevo el Lunes a mediod\xEDa. Las recompensas estar\xE1n disponibles
+      cuando la Incursi\xF3n comience de nuevo."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

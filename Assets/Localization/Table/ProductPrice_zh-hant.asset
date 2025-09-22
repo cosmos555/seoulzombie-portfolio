@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ProductPrice_zh-hant
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-hant
+  m_SharedData: {fileID: 11400000, guid: deaaeff19d6ebd5488ba76fbff73957e, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 32449990656
+    m_Localized: NT$26
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1000520519680
+    m_Localized: NT$78
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1102924451840
+    m_Localized: NT$235
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1276732215296
+    m_Localized: NT$617
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1565707177984
+    m_Localized: NT$140
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74812721172480
+    m_Localized: NT$24
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74882099154944
+    m_Localized: NT$95
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74978291322880
+    m_Localized: NT$285
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75084042309632
+    m_Localized: NT$783
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75158340210688
+    m_Localized: NT$1,305
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75215076560896
+    m_Localized: NT$2,824
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7803521066569728
+    m_Localized: NT$154
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15404396006051840
+    m_Localized: NT$451
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35657536743641088
+    m_Localized: NT$178
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

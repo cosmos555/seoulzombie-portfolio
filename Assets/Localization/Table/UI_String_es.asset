@@ -1,0 +1,1966 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_String_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: cb2fffb3cce509d4e9d8318c701d85b8, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1441430310765461509
+  m_TableData:
+  - m_Id: 222822389378682880
+    m_Localized: "\xBFQuieres mejorar?\nCoste: <sprite=33> 1000"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 223520448932712448
+    m_Localized: Ya existe esa cuenta de Game Center.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226094337386844160
+    m_Localized: "Elige g\xE9nero"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226094416583692288
+    m_Localized: Mujer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226094439383928832
+    m_Localized: Hombre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 226095784186843136
+    m_Localized: "Elige el g\xE9nero de tu personaje."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 159772514760495104
+    m_Localized: Lista adquirida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71400742994952192
+    m_Localized: 'PH: <color=green>{sp}</color>
+
+      Lanzamiento: <color=green>{usingTime}</color>s
+
+      Enfriamiento:
+      <color=green>{coolTime}</color>s
+
+'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 86235001266274304
+    m_Localized: 'PH: <color=green>{sp}</color>
+
+      Lanzamiento: <color=green>{usingTime}</color>s
+
+      Enfriamiento:
+      <color=green>{coolTime}</color>s
+
+      Alcance: {maxRange}M
+
+'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 86235622123929600
+    m_Localized: 'PH: <color=green>{sp}</color>
+
+      Lanzamiento: <color=green>{usingTime}</color>s
+
+      Enfriamiento:
+      <color=green>{coolTime}</color>s
+
+      Alcance: {minRange}M~
+
+'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 86239132286615552
+    m_Localized: 'PH: <color=green>{sp}</color>
+
+      Lanzamiento: <color=green>{usingTime}</color>s
+
+      Enfriamiento:
+      <color=green>{coolTime}</color>s
+
+      Alcance: {minRange} - {maxRange}M
+
+'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 169925603941388288
+    m_Localized: Todos los tipos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111922459873755136
+    m_Localized: Nivel de mejora total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568933081088
+    m_Localized: ATQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664006
+    m_Localized: Aumentar ATQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664009
+    m_Localized: Aumentar VATQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114135846624018432
+    m_Localized: Revive en la zona anterior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132557259626221568
+    m_Localized: "Mejor r\xE9cord"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83331130101497856
+    m_Localized: "M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127518712691134464
+    m_Localized: Asalto de Jefes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71749031707656192
+    m_Localized: Parte inferior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136220082860429312
+    m_Localized: "Nivel de invocaci\xF3n de Parte inferior"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854436941316096
+    m_Localized: Nivel de mejora de Parte inferior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152544854934261760
+    m_Localized: "Modo L\xEDmite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152550727811305472
+    m_Localized: "Salir del Modo L\xEDmite."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152550542402097152
+    m_Localized: "Entrar en Modo L\xEDmite."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664003
+    m_Localized: "DA\xD1O CR\xCDT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86931044580622336
+    m_Localized: "Aumentar DA\xD1O CR\xCDT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116649199825293312
+    m_Localized: Chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129365149318090752
+    m_Localized: Asegura la zona
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131479138336477184
+    m_Localized: <color=red>Fracaso al asegurar la zona</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129698354592190464
+    m_Localized: "<color=green>Zona asegurada con \xE9xito</color>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164987414097018880
+    m_Localized: ATQ cuerpo a cuerpo adicional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164993444314988544
+    m_Localized: ATQ cuerpo a cuerpo adicional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164182038405562368
+    m_Localized: Colecciona la lista inferior.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164146523698597888
+    m_Localized: "Colecci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152897689278451712
+    m_Localized: Volver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131528820051906560
+    m_Localized: Volver a la zona anterior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156462676890587136
+    m_Localized: Completar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156462699749543936
+    m_Localized: Completar todo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73299527715110912
+    m_Localized: Confirmar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129700102765514752
+    m_Localized: VALE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664005
+    m_Localized: "Tasa de CR\xCDT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164950848234438656
+    m_Localized: Nivel actual
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155077765575184384
+    m_Localized: Diario
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155069933794594816
+    m_Localized: La fecha cambia a medianoche.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156470175601496064
+    m_Localized: "Cada d\xEDa puedes recibir hasta 2 tickets gratis.\nTickets gratis
+      actuales: {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 71456023586127872
+    m_Localized: "DA\xD1O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664004
+    m_Localized: "Res. DA\xD1O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72581558991175680
+    m_Localized: "Consigue habilidades activas dependiendo del n\xFAmero de enemigos
+      que hayas eliminado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86931981638467584
+    m_Localized: "Aumentar Res. DA\xD1O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71153346432057344
+    m_Localized: No disponible durante el enfriamiento.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664011
+    m_Localized: "DA\xD1O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106850049692958720
+    m_Localized: "Aumentar Tasa de adquisici\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170277927410962432
+    m_Localized: Equipo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106849924090331136
+    m_Localized: "Aumentar Adquisici\xF3n de EXP"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121006699697639424
+    m_Localized: Guardado forzado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155100068639903744
+    m_Localized: Obtener todo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164512838397431808
+    m_Localized: <#FFFFFF><sprite=19> <#FFA500>{count}<#FFFFFF> Dado(s) obtenidos.
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 72791401643491328
+    m_Localized: '[{name}]<#FFFFFF> obtenido.'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 172057865189298176
+    m_Localized: "<#FFFFFF><sprite=20> <#FFA500>{count}<#FFFFFF> Ficha(s) de invocaci\xF3n
+      de equipo obtenidas."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 139517222428839936
+    m_Localized: '{count} <sprite name=part_weapon> Parte(s) de arma conseguidas.'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 172058451850792960
+    m_Localized: "<#FFFFFF><sprite=21> <#FFA500>{count}<#FFFFFF> Ficha(s) de invocaci\xF3n
+      de equipo obtenidas."
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 106841172880556032
+    m_Localized: "Aumentar Adquisici\xF3n de oro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73362801450139648
+    m_Localized: Vincular cuenta de Google
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70751383089430528
+    m_Localized: "INICIO SESI\xD3N DE INVITADO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82975190126854144
+    m_Localized: Pistola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71748884340785152
+    m_Localized: Sombrero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136219400166150144
+    m_Localized: "Nivel de invocaci\xF3n de Sombrero"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854372965597184
+    m_Localized: Nivel de mejora de Sombrero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113703207652196352
+    m_Localized: "<color=green>En posesi\xF3n</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 106885574344736768
+    m_Localized: "Efectos en posesi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71456919191666688
+    m_Localized: PS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113703458068922368
+    m_Localized: <color=purple>Invocando</color>
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 143799428798189568
+    m_Localized: "Ahora mismo est\xE1s <color=red>en una misi\xF3n</color>.\n\xBFEst\xE1s
+      seguro de que quieres salir?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73356436816117760
+    m_Localized: Invocando.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164922865582981120
+    m_Localized: Aprender
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164923925231943680
+    m_Localized: Subida de nivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71456954314768384
+    m_Localized: PS perdidos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73299181596950528
+    m_Localized: Introduce tu apodo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71154556086108160
+    m_Localized: '[{name}]<#FFFFFF> se ha desbloqueado.'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 83331065681182720
+    m_Localized: Maestro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164951462557368320
+    m_Localized: "Nivel m\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82975004109471744
+    m_Localized: "Mel\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121013333425623040
+    m_Localized: "Men\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664000
+    m_Localized: "PS m\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664007
+    m_Localized: "Aumentar PS m\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127518601357529088
+    m_Localized: "Misi\xF3n de miner\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 115936242518884352
+    m_Localized: "Misi\xF3n completada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164987526571474944
+    m_Localized: "Munici\xF3n adicional"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664010
+    m_Localized: VMOV
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664001
+    m_Localized: "PH m\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147102031049101312
+    m_Localized: <sprite=3> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 151418388569886720
+    m_Localized: "DA\xD1O acumulado: {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 132557882908184576
+    m_Localized: OLEADA {wave}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 71153749978628096
+    m_Localized: Debes completar la zona anterior.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71153011302973440
+    m_Localized: Debes seleccionar un objetivo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 109068563124224000
+    m_Localized: "Conversi\xF3n de efecto necesaria."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164950878085300224
+    m_Localized: Siguiente nivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140227234839105536
+    m_Localized: Entra en el siguiente nivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129702561667846144
+    m_Localized: Asegura la siguiente zona
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85863218327486464
+    m_Localized: ' NV. {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 70970864885678080
+    m_Localized: ' NV. {upgrade}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 143793551898808320
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132555971261861888
+    m_Localized: "Sin r\xE9cord"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 172833673126318080
+    m_Localized: Sin efectos intercambiables.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164983304006254592
+    m_Localized: Tienes que aprender la pasiva anterior.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71151754135846912
+    m_Localized: <sprite name=dia> Diamantes insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 109704016017915904
+    m_Localized: <sprite=19> Dados insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71152655357558784
+    m_Localized: <sprite name=exp> EXP insuficiente.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71511405968867328
+    m_Localized: <sprite=3> Oro insuficiente.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72625423123070976
+    m_Localized: Objetos insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170324944405368832
+    m_Localized: "<sprite name=item_summon_token> Fichas de invocaci\xF3n de equipo
+      insuficientes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111252773586714624
+    m_Localized: Nivel insuficiente.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71150556339093504
+    m_Localized: <sprite name=part_cloth> Partes de armadura insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71150108311928832
+    m_Localized: <sprite name=part_weapon> Partes de arma insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71517221677547520
+    m_Localized: Habilidades insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170325206540980224
+    m_Localized: "<sprite name=skill_summon_token> Fichas de invocaci\xF3n de habilidades
+      insuficientes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82933869374767104
+    m_Localized: PH insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72250859461394432
+    m_Localized: <sprite=9> Tickets de Defensa nocturna insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 146723754014904320
+    m_Localized: "<sprite=10> Tickets de misi\xF3n de Miner\xEDa insuficientes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 146723781097525248
+    m_Localized: "<sprite=11> Ticket de Incursi\xF3n de mundo insuficientes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72250482322161664
+    m_Localized: <sprite=8> Tickets de Patrulla nocturna insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71153209383174144
+    m_Localized: No se puede usar con el arma actual.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86144099776626688
+    m_Localized: No adquirido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113705433971982336
+    m_Localized: <color=red>No adquirido</color>
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 72286112284524544
+    m_Localized: <color=white>Nivel</color> {level}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 71738085908004864
+    m_Localized: Invoca {value} veces
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 109360440453005312
+    m_Localized: "Conversi\xF3n de efecto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72957631729876992
+    m_Localized: "Recoge objetos autom\xE1ticamente"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134789965365874688
+    m_Localized: Nivel del jugador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 171689927898796032
+    m_Localized: Aprendizaje disponible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73372969919430656
+    m_Localized: Conjunto de equipo de Principiante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73375974597181440
+    m_Localized: Conjunto de armas de Principiante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420835860680704
+    m_Localized: Mejora habilidad activa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420932950429696
+    m_Localized: Asegurar zona
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421080245997568
+    m_Localized: Completa todos los encargos diarios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73325327084535808
+    m_Localized: Completa la Defensa nocturna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73317436210397184
+    m_Localized: Recoge objeto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421217500401664
+    m_Localized: Invoca equipo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420779472457728
+    m_Localized: Mejora equipo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73317229481541632
+    m_Localized: Elimina enemigo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155420983642787840
+    m_Localized: Sube de nivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421032879722496
+    m_Localized: Juega durante cierto tiempo (Minutos)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155421158855643136
+    m_Localized: Sube de grado el equipo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73325132561104896
+    m_Localized: Completa la Patrulla nocturna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73326107413823488
+    m_Localized: Mejora atributo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147482634584035328
+    m_Localized: "Incursi\xF3n de mundo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86228617791438848
+    m_Localized: Alcance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164987489695154176
+    m_Localized: ATQ a distancia adicional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164993474761441280
+    m_Localized: ATQ a distancia adicional
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127513758211477504
+    m_Localized: "Clasificaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 155077696583077888
+    m_Localized: Repetir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 152544737623773184
+    m_Localized: "Modo repetici\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164986387666944000
+    m_Localized: Reiniciar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111171357502980096
+    m_Localized: '[Recompensa]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82938193169514496
+    m_Localized: Recup. de PS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 82975217402413056
+    m_Localized: Rifle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84063360993837056
+    m_Localized: Recup. de PH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664002
+    m_Localized: ATQ de habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664008
+    m_Localized: Mejorar ATQ de habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750568945664012
+    m_Localized: "DA\xD1O de habilidad"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 109688795870167040
+    m_Localized: Elige una mascota.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116651398252957696
+    m_Localized: Enviar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83331172707237888
+    m_Localized: Sonidos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71749098178985984
+    m_Localized: Zapatos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136220324066463744
+    m_Localized: "Nivel de invocaci\xF3n de Zapatos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854461398302720
+    m_Localized: Nivel de mejora de Zapatos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170290381708824576
+    m_Localized: Habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 170294435780464640
+    m_Localized: "Nivel de invocaci\xF3n de habilidad"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 162295980298571776
+    m_Localized: Aspecto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164507187927552000
+    m_Localized: Consigue este aspecto al completarlo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 162314165622116352
+    m_Localized: <color=orange>Aspecto</color>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169152294823890944
+    m_Localized: Modo ausente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 169177974001340416
+    m_Localized: '[Modo ausente]
+
+      Toca la pantalla durante 3s para salir del
+      Modo ausente.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 162353593967153152
+    m_Localized: Efecto de equipo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129687024875311104
+    m_Localized: "Recompensa de \xE9xito"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 132545923051655168
+    m_Localized: "Aniquilaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 171724541690351616
+    m_Localized: Nada que reiniciar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86203934979293184
+    m_Localized: "Est\xE1 demasiado cerca."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 86203964817571840
+    m_Localized: "Est\xE1 demasiado lejos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71748993463992320
+    m_Localized: Parte superior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136219864890839040
+    m_Localized: "Nivel de invocaci\xF3n de Parte superior"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854403005202432
+    m_Localized: Nivel de mejora de Parte superior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147086954996666368
+    m_Localized: "Adquisici\xF3n <sprite=3> total: {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 147494540925440000
+    m_Localized: "DA\xD1O total: {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 86228655330459648
+    m_Localized: Ilimitado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70933411881664512
+    m_Localized: Mejorar ATQ Nv. 1\n<color=green>Aumenta</color> el <color=green>ATQ</color>
+      en <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 70936579461988352
+    m_Localized: "Mejorar DA\xD1O CR\xCDT Nv. 1\\n<color=green>Aumenta</color> el
+      <color=green>DA\xD1O CR\xCDT</color> en <color=yellow> {value} </color>"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 70936764091056128
+    m_Localized: Mejorar DEF Nv. 1\n<color=green>Aumenta</color> la <color=green>DEF</color>
+      en <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 70935924978597888
+    m_Localized: "Mejorar PS m\xE1x. Nv. 1\\n<color=green>Aumenta</color> los <color=green>PS
+      m\xE1x.</color> en <color=yellow> {value} </color>"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 70936160966918144
+    m_Localized: "Mejorar PH m\xE1x. Nv. 1\\n<color=green>Aumenta</color> los <color=green>PH
+      m\xE1x.</color> en <color=yellow> {value} </color>"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 82936852997111808
+    m_Localized: Mejorar Recup. de PS. Nv. 1\n<color=green>Aumenta</color> la <color=green>Recup.
+      de PS</color> en <color=yellow> {value} </color>
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 70936385827749888
+    m_Localized: 'Mejorar ATQ de habilidad Nv. 1\n<color=green>Aumenta</color> el
+      <color=green>ATQ de habilidad</color> en <color=yellow> {value} </color> '
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 86148968734425088
+    m_Localized: Ver no obtenidos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83332217596444672
+    m_Localized: Volumen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71748832142671872
+    m_Localized: Arma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 136215927802531840
+    m_Localized: "Nivel de invocaci\xF3n de Arma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110854346759585792
+    m_Localized: Nivel de mejora de Arma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72582864657039360
+    m_Localized: "Bot\xEDn posible"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 143793413134454784
+    m_Localized: "S\xED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750819026845696
+    m_Localized: Inventario
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71016289957167104
+    m_Localized: Mejorar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71760530064916480
+    m_Localized: "Invocaci\xF3n en cadena"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72958591717982208
+    m_Localized: Comprar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72448703380176896
+    m_Localized: Tiempo restante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16935452672
+    m_Localized: Atributos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72228713808904192
+    m_Localized: Volver a entrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70960572738945024
+    m_Localized: Cerrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72439950496874496
+    m_Localized: Volver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71780425586556928
+    m_Localized: Ir al pueblo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 76033514535813120
+    m_Localized: Ir al pueblo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71026765759889408
+    m_Localized: Revivir en el pueblo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72629881341067264
+    m_Localized: Mejorar todo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70962904432230400
+    m_Localized: Sombrero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70962848044007424
+    m_Localized: Arma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72194091062509568
+    m_Localized: "Misi\xF3n completada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72201866907860992
+    m_Localized: "Misi\xF3n fallida"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71754419056263168
+    m_Localized: Recibir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72045778539495424
+    m_Localized: Invocar Jefe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70963001152880640
+    m_Localized: Parte superior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73231751759642624
+    m_Localized: Tienda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750804363558912
+    m_Localized: Estado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70959807567872000
+    m_Localized: Opciones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750843135705088
+    m_Localized: "Invocaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72973119767822336
+    m_Localized: Invocando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70750832574447616
+    m_Localized: Habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71754707636961280
+    m_Localized: Saltar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72626260394229760
+    m_Localized: Subir de grado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70963303314735104
+    m_Localized: Zapatos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71349711439249408
+    m_Localized: Activas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72277825895907328
+    m_Localized: Defensa nocturna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72277720446910464
+    m_Localized: Patrulla nocturna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72996707765960704
+    m_Localized: Correo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71026924103254016
+    m_Localized: "Revivir aqu\xED\n<sprite=0> - 100"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70751048723709952
+    m_Localized: Ir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71737117061529600
+    m_Localized: "Misi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70977959295041536
+    m_Localized: Equipar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70961123434283008
+    m_Localized: TODO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72294025182953472
+    m_Localized: Entrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72046371609886720
+    m_Localized: Enemigos derrotados
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73312651914625024
+    m_Localized: Encargo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71349770734125056
+    m_Localized: Pasivas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72930815023628288
+    m_Localized: Mascota
+    m_Metadata:
+      m_Items: []
+  - m_Id: 70963174297944064
+    m_Localized: Parte inferior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 71007402646421504
+    m_Localized: Desequipar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73388484918362112
+    m_Localized: Tabla de probabilidades
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73329159000670208
+    m_Localized: Adquirir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72208786200838144
+    m_Localized: "Bot\xEDn Adquirido"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177135125676134400
+    m_Localized: Seleccionar estilo de combate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177135173461839872
+    m_Localized: Siempre puedes cambiar tu estilo de combate usando un arma diferente.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146184197705728
+    m_Localized: Guerra moderna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146210986725376
+    m_Localized: Con armas de fuego como arma principal, combates desde la distancia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146331606519808
+    m_Localized: "Ps\xEDquico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146833434021888
+    m_Localized: "Combate a distancia con ingenier\xEDa y poderes ps\xEDquicos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177146865604333568
+    m_Localized: Combate a corta distancia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177147018595766272
+    m_Localized: Combate a corta distancia con armas cuerpo a cuerpo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 177157451343958016
+    m_Localized: 'Estilo seleccionado: <color=green>{value}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 177157549205458944
+    m_Localized: Tienes que seleccionar un estilo de combate.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 179337746474307584
+    m_Localized: Personal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181508700906426368
+    m_Localized: Fallo al cargar (guest_login_fail)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181521592527589376
+    m_Localized: Salida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181525925801463808
+    m_Localized: Toca en cualquier lugar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181529967416020992
+    m_Localized: "Servidor cerrado.\n\xA1Comprueba los avisos en nuestro Lounge!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181813999424999424
+    m_Localized: Ya existe esa cuenta de Google.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181910510632669184
+    m_Localized: Borrar cuenta existente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181910573710807040
+    m_Localized: Vincular cuenta existente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 181914243391262720
+    m_Localized: Reinicia el juego para vincular tu cuenta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182605169419849728
+    m_Localized: Reclamar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182605203817336832
+    m_Localized: Reclamar todo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182618473664057344
+    m_Localized: Hasta {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 183667691526787072
+    m_Localized: No hay correos que reclamar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183667989825687552
+    m_Localized: No hay aspectos disponibles.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183715001929535488
+    m_Localized: Diamantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183715031356772352
+    m_Localized: Paquetes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 183732053977305088
+    m_Localized: Comprado (Comprueba el correo)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184085201392734208
+    m_Localized: Precio especial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184085368502194176
+    m_Localized: Evento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184482447158382592
+    m_Localized: "cada {day} d\xEDa(s) {limit}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 184490140807958528
+    m_Localized: '{limit} por cuenta'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 184490225369321472
+    m_Localized: 'Puedes comprarlo de nuevo
+
+      en {day}d {time}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 184491745745801216
+    m_Localized: Comprado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184844206411059200
+    m_Localized: "Puedes cancelar la compra dentro de 7 d\xEDas. (No se puede cancelar
+      si el objeto ha sido reclamado en el correo o usado)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184856818200842240
+    m_Localized: '{day}d {time} restantes'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 184862702733856768
+    m_Localized: "No est\xE1 a la venta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185214197505429504
+    m_Localized: "Mi clasificaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185532787244896256
+    m_Localized: Potenciador de anuncios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185533107471618048
+    m_Localized: Opciones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185533411629961216
+    m_Localized: 'Recibir potenciadores viendo un anuncio.
+
+      (Compra Quitar
+      anuncios para tener potenciadores ilimitados)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185590956058972160
+    m_Localized: Potenciador de ATQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185591037235531776
+    m_Localized: Potenciador de ATQ de habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185591070282452992
+    m_Localized: "Potenciador de Adquisici\xF3n de oro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185591076922036224
+    m_Localized: Potenciador de EXP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601565387362304
+    m_Localized: Aumentar ATQ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601671914295296
+    m_Localized: Mejorar ATQ de habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601678826508288
+    m_Localized: "Aumentar Adquisici\xF3n de oro "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185601683255693312
+    m_Localized: "Aumentar Adquisici\xF3n de EXP "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185817534227517440
+    m_Localized: <sprite=23>Ver anuncio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186213504366907392
+    m_Localized: Ver todo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186218191807811584
+    m_Localized: Anuncio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186288925024423936
+    m_Localized: Gratis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186289837675614208
+    m_Localized: <sprite=0> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 186290020576628736
+    m_Localized: <sprite=3> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 186290043158761472
+    m_Localized: <sprite=22> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 186298017931563008
+    m_Localized: Millas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186298047023255552
+    m_Localized: General
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186303194185043968
+    m_Localized: <sprite=22> Millas insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186582995844173824
+    m_Localized: "Recompensa en desconexi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186583059152998400
+    m_Localized: '{hour}h {min}m'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 186583113779613696
+    m_Localized: "(12h m\xE1x.)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186661752294576128
+    m_Localized: "M\xE1x."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186661801938358272
+    m_Localized: "M\xEDn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186673634178994176
+    m_Localized: "Almac\xE9n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186682205792866304
+    m_Localized: "El almac\xE9n est\xE1 vac\xEDo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186699714013138944
+    m_Localized: Usar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186699810154975232
+    m_Localized: Usar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186948285559967744
+    m_Localized: Recibir recompensas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186948341528760320
+    m_Localized: '<sprite=23>
+
+      Recibir x1,5'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 186951836625506304
+    m_Localized: Recibir x1,5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 187018576550137856
+    m_Localized: Asistencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 187024702578593792
+    m_Localized: '{day}d'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 187812617588019200
+    m_Localized: '[Encargos diarios]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 187812649145962496
+    m_Localized: '[Encargos repetidos]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 189512002109673472
+    m_Localized: Detalles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 189523504862564352
+    m_Localized: 'ATQ: {att}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525113382342656
+    m_Localized: "PS m\xE1x.: {mhp}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525167644053504
+    m_Localized: 'Recup. de PS: {rhp}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525216193122304
+    m_Localized: "PH m\xE1x.: {msp}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525293301207040
+    m_Localized: 'Recup. de PH: {rsp}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525343033069568
+    m_Localized: "DA\xD1O CR\xCDT: {cat}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525378693042176
+    m_Localized: 'DEF: {def}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525443549564928
+    m_Localized: 'ATQ de habilidad: {sat}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525476718120960
+    m_Localized: "ATQ a mel\xE9 adicional: {closeAtt}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525527188180992
+    m_Localized: 'ATQ a distancia adicional: {rangeAtt}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525566157459456
+    m_Localized: "Munici\xF3n adicional: {moreAmmo}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 189525605084794880
+    m_Localized: "Tasa de CR\xCDT: {criticalRate}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 190202063251804160
+    m_Localized: Tienes suficientes PS.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190211481393664000
+    m_Localized: "Condici\xF3n para recuperaci\xF3n de habilidad"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190248138792734720
+    m_Localized: Pase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190320965520691200
+    m_Localized: Recompensa gratis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190321014904426496
+    m_Localized: Recompensa de pase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190540644898017280
+    m_Localized: '<sprite=29>
+
+      <color=#92FF00>Pase de nivel{series}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 190540737776685056
+    m_Localized: '<sprite=30>
+
+      <color=#FF9D00>Pase de fase{series}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 190540751743717376
+    m_Localized: '<sprite=15>
+
+      <color=#00FFB6>Pase de nivel de habilidades
+      acumuladas{series}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 191789816611573760
+    m_Localized: "Recompensa de pase\n\uFF046,5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192011949094703104
+    m_Localized: 'Nivel actual: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 192012040530530304
+    m_Localized: 'Fase actual: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 192012041453277184
+    m_Localized: 'Nivel de habilidades acumuladas actual: {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 192012154762399744
+    m_Localized: '[Pase de nivel {series}] Aumenta el nivel del jugador para conseguir
+      recompensas.
+
+      Compra el Pase y consigue recompensas adicionales.'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 192012299507830784
+    m_Localized: '[Pase de fase {series}] Consigue recompensas por tu progreso de
+      fases.
+
+      Compra el pase y consigue recompensas adicionales.'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 192012300258611200
+    m_Localized: '[Pase de nivel de habilidades acumuladas {series}] Consigue recompensas
+      por tus niveles de nivel de habilidades activas totales.
+
+      Compra el Pase
+      y consigue recompensas adicionales.'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 192418040194502656
+    m_Localized: Golpea para recuperar PS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192470897035808768
+    m_Localized: "ATQ basado en Res. DA\xD1O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192470996751192064
+    m_Localized: ATQ basado en los PS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192529698191544320
+    m_Localized: Tu cuenta ha sido bloqueada.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192534489525358592
+    m_Localized: "Hay una nueva versi\xF3n del juego.\n\xA1Instala la actualizaci\xF3n
+      desde la tienda!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192535443222007808
+    m_Localized: Ir a la tienda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192538404853616640
+    m_Localized: "Conexi\xF3n con el servidor perdida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192538559761846272
+    m_Localized: "Esta cuenta ha iniciado sesi\xF3n en otro dispositivo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193070488328310784
+    m_Localized: "Introduce el c\xF3digo del cup\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193087185403744256
+    m_Localized: "Cup\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193092272100446208
+    m_Localized: "Cup\xF3n usado (Comprueba el correo.)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193194541600968704
+    m_Localized: Lounge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193269434522767360
+    m_Localized: <sprite=32> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 193269490223124480
+    m_Localized: <sprite=32> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 193269491737268224
+    m_Localized: <sprite=32> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 193275923098472448
+    m_Localized: <sprite=32> Tickets de evento insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193275926311309312
+    m_Localized: <sprite=32> Tickets de evento insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193275927380856832
+    m_Localized: <sprite=32> Tickets de evento insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193284726783184896
+    m_Localized: '[Efecto de sonido]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193703694870220800
+    m_Localized: "Puedes obtener hasta 2 tickets gratis cada d\xEDa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193730720024989696
+    m_Localized: Producto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193733563209453568
+    m_Localized: "No puedes reclamar m\xFAltiples productos de pago a la vez."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193736362106261504
+    m_Localized: "Una vez que hayas reclamado el objeto, el objeto se considera usado
+      y <color=red>ser\xE1 imposible su cancelaci\xF3n.</color>\n\xBFQuieres reclamar
+      el/los objeto(s)?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193818757677420544
+    m_Localized: '{value} Estrellas'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 193822898223026176
+    m_Localized: Probabilidad de nivel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 194490630157340672
+    m_Localized: "El anuncio a\xFAn no est\xE1 disponible."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 194685679054852096
+    m_Localized: "M\xE1s tarde"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 194690229300072448
+    m_Localized: "Hay una actualizaci\xF3n.\n\xBFQuieres actualizar ahora?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195070839113879552
+    m_Localized: "Texto de DA\xD1O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195070875482689536
+    m_Localized: Texto de Oro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195070890926116864
+    m_Localized: Texto de EXP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195071138503299072
+    m_Localized: Opciones de texto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 195971711578640384
+    m_Localized: "Error de red.\nEnv\xEDa una pregunta a los desarrolladores."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197160872062980096
+    m_Localized: PH insuficientes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197773379932753920
+    m_Localized: "Fallo al verificar la versi\xF3n\nEnv\xEDa una pregunta a los desarrolladores."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 198556520213614592
+    m_Localized: "1\xAA vez gratis"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 199609610182299648
+    m_Localized: Recoger habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 199938991765295104
+    m_Localized: Guardar y salir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 199975944648888320
+    m_Localized: "Int\xE9ntalo de nuevo para guardar y salir del juego."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200023188207013888
+    m_Localized: "Nivel de invocaci\xF3n de habilidad insuficiente. (Nv.2 o m\xE1s
+      alto necesario.)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200042979420508160
+    m_Localized: No es tiempo de recogida.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200098557245231104
+    m_Localized: Lista de recogida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200184663471001600
+    m_Localized: "Nivel m\xE1x. alcanzado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201460014281101312
+    m_Localized: "Puedes cambiar una estad\xEDstica de <color=#001270>Grado m\xE1x.</color>.
+      \xBFQuieres cambiarla?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 201475527073828864
+    m_Localized: Invocar habilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202500777421017088
+    m_Localized: Asistencia de nueva cuenta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202548016742895616
+    m_Localized: Asistencia especial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202607010173915136
+    m_Localized: PP insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 203329808324333568
+    m_Localized: "Se est\xE1 registrando la Incursi\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 203374078527770624
+    m_Localized: "La clasificaci\xF3n y la puntuaci\xF3n se actualiza cada minuto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205091360010375168
+    m_Localized: "Tasa de Res. DA\xD1O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205781241283973120
+    m_Localized: <sprite=33> Reliquias insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205803613126889472
+    m_Localized: Tienda de reliquias
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205820851569528832
+    m_Localized: <sprite=33> {value}
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 205893075538251776
+    m_Localized: "1\xBA puesto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893133524504576
+    m_Localized: "2\xBA a 3\xBA puesto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893324616994816
+    m_Localized: "4\xBA a 10\xBA puesto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893377851101184
+    m_Localized: "11\xBA a 1000\xBA puesto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 205893445404561408
+    m_Localized: "Recompensa b\xE1sica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 207236046489620480
+    m_Localized: PC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 207251360644304896
+    m_Localized: '<color=green>Aumento de PC</color> : <color=#FFCF00>{value}</color>'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 207256657593077760
+    m_Localized: "<color=red>Reducci\xF3n de PC</color> : <color=#FFCF00>{value}</color>"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 208325577938800640
+    m_Localized: Equipar ahora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 208325655541813248
+    m_Localized: Obtener mejor equipo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 209766055246794752
+    m_Localized: "Tasa de penetraci\xF3n de armadura"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 209801271164243968
+    m_Localized: Reprod. auto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 215542977604063232
+    m_Localized: "Incursi\xF3n terminada\nSe reinicia en {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 215572014602883072
+    m_Localized: "{day}d {time}\nhasta que termine la Incursi\xF3n"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 215584904609239040
+    m_Localized: Se recomienda un equipo mejor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 215937368512499712
+    m_Localized: Mi grado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 215937445524115456
+    m_Localized: '{day}d {time}
+
+      hasta que termine la Arena'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 215937566936633344
+    m_Localized: 'Arena terminada
+
+      Se reinicia en {value}'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 215947816834142208
+    m_Localized: Arena
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218838048571101184
+    m_Localized: Victoria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218838084478537728
+    m_Localized: Derrota
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218838120419528704
+    m_Localized: Empate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219591593339621376
+    m_Localized: "Recompensa de victoria b\xE1sica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219614463704928256
+    m_Localized: "Puntuaci\xF3n de Arena actual: {value}"
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 219630403481997312
+    m_Localized: '{value} pts'
+    m_Metadata:
+      m_Items:
+      - rid: 1441430310765461509
+  - m_Id: 219647309681233920
+    m_Localized: "11\xBA a 100\xBA puesto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219647345257320448
+    m_Localized: "101\xBA a 1000\xBA puesto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 219651660671848448
+    m_Localized: <sprite=12> Tickets de Arena insuficientes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220999225325621248
+    m_Localized: "\xBFQuieres borrar tu cuenta?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220999247802896384
+    m_Localized: Cuenta borrada.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 220999266425606144
+    m_Localized: Borrar cuenta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 221027433865515008
+    m_Localized: Limitado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193699081148403712
+    m_Localized: Rank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255433927910199296
+    m_Localized: "Selecci\xF3n ling\xFC\xEDstica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255455644741242880
+    m_Localized: hora caliente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255459891868307456
+    m_Localized: "la primera vez que compraron un diamante,\n<color=#00ffc6>\xA1Dos
+      veces el diamante!</color>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 255462501480370176
+    m_Localized: Pre-conjunto de habilidades para usar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 256103772855177216
+    m_Localized: "Puedes obtener un buffet a trav\xE9s de la verificaci\xF3n de anuncios.\n(Aplicando
+      indefinidamente en la compra de desinformaci\xF3n publicitaria)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 258001209052073984
+    m_Localized: Auto
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1441430310765461509
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00c0e9f298aafd000080aed9465e32010080ae67d75e32010080aead086232010090abb2cbe42b0200c0e926a023fc000080ae63240c31010090eb32b1f0d60100902bdf38f2190200906b92849c0a0200c0a917b1cafc000080ee53b1f493010080ee0577f4930100902b17404663020090ebb22caaef0100906b7fb745630200c0a9e5649b02010090ab0d8e77480200c069b768ddfe0000c0e90cd6cf00010080ee607df6930100c0e95e4404fc000080aedda0a6260100c029041004fc0000c02912d903fc0000c029719c04fc0000c0e9f18f01fc0000c069747104fc000090ab67ce8e0a0200902be680010c020090aba7ced595020090ab65c9d595020090ebcf9ed5950200902bf74bbe90020090abebe1708f0200906b3bce708f0200902beace698f0200902bc488ca88020090ab6cc36375020090ebc14de0960200906be1f97198020090eb9f9f52a10200902b231654a10200906bc52254a10200902b132e54a10200902b074054a10200906b9b4b54a1020090ebe85354a1020090ab026354a1020090abbb6a54a1020090eb7b7654a1020090ab8e7f54a1020090eb9e8854a10200906bfeb4efa40200906b9ecaefa4020090ebdecdefa40200906bfcee29aa0200906bb2d929aa0200906b33ef29aa0200902b95092aaa020090ab482b2aaa0200906b752b2aaa0200902b59f938db0200902b1a2295b0020090eb2894a1ae020090abce93a1ae020090abd686a1ae0200906bb2034ee00200902bfdd452e0020090eb3532c3fd020090ebe99addfd0200902b6ef629ff020090ebb2122aff020090abf0303a0c0300906b35b0480c03

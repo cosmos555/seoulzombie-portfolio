@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7268918903892827710
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2557478870667075405}
+  - component: {fileID: 8339754840564009168}
+  m_Layer: 0
+  m_Name: 104_firstaid
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2557478870667075405
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7268918903892827710}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8339754840564009168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7268918903892827710}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 173048939cd92ec44aaa38fa371c07fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  no: 11
+  name: "\uC751\uAE09\uCC98\uCE58"
+  grade: 1
+  level: 1
+  activeObject: {fileID: 7466448350866459664, guid: 78c13d212c938304c809c1ec1f3bf244, type: 3}
+  sticky: 1
+  icon: {fileID: 21300000, guid: 2878fcb37b5dd2442853b2f53e3417bf, type: 3}
+  value:
+    usingTime: 500
+    coolTime: 10000
+    attRate: 0
+    satRate: 0
+    conditionLevel: 1
+    conditionLifeTime: 5500
+  lValue:
+    usingTime: 0
+    coolTime: 0
+    attRate: 0
+    satRate: 0
+    conditionLevel: 0
+    conditionLifeTime: 0
+  mValue:
+    usingTime: 0
+    coolTime: 0
+    attRate: 0
+    satRate: 0
+    conditionLevel: 0
+    conditionLifeTime: 0
+  motion: 1
+  animation: 
+  animationNo: 1
+  animationLoop: 0
+  atStart: 0
+  possibleAttack: 0
+  isTarget: 0
+  stickType: []
+  img: []
+  explain: "\uC2A4\uD0AC\uC124\uBA852\n\u3141\u3134\u3147\u3141\u3147\u3141\u3148\u3147"
+  open: 1

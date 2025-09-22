@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Tips Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Tips
+  m_TableCollectionNameGuidString: fbdef9793e543c44abbc77efb17d0d50
+  m_Entries:
+  - m_Id: 25269342208
+    m_Key: tips0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29664972800
+    m_Key: tips1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 73214431232
+    m_Key: tips2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 98535444480
+    m_Key: tips3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114876452864
+    m_Key: tips4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 120840753152
+    m_Key: tips5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131079049216
+    m_Key: tips6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 138284863488
+    m_Key: tips7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147092901888
+    m_Key: tips8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 154713952256
+    m_Key: tips9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1538088466354176
+    m_Key: tips10
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 8512306957968211993
+  references:
+    version: 2
+    RefIds:
+    - rid: 8512306957968211993
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1699266619702

@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: WealthName Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: WealthName
+  m_TableCollectionNameGuidString: 68071822dda91d34ca0f4b15b9b385ec
+  m_Entries:
+  - m_Id: 8424898560
+    m_Key: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20508688384
+    m_Key: 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29857792000
+    m_Key: 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 49361305600
+    m_Key: 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54218309632
+    m_Key: 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 192462569472
+    m_Key: 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111852343349972992
+    m_Key: 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111873947421347840
+    m_Key: 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111873956522987520
+    m_Key: 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111873962738946048
+    m_Key: 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111873966689980416
+    m_Key: 11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111873971219828736
+    m_Key: 12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111873982418620416
+    m_Key: 13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113683368506003456
+    m_Key: 14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114447917421137920
+    m_Key: 15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 115771767261990912
+    m_Key: 16
+    m_Metadata:
+      m_Items: []
+  - m_Id: 115771777366069248
+    m_Key: 17
+    m_Metadata:
+      m_Items: []
+  - m_Id: 115771793954541568
+    m_Key: 18
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119583957962166272
+    m_Key: 45
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119583968179490816
+    m_Key: 46
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119583995027230720
+    m_Key: 47
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584055538454528
+    m_Key: 48
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584056608002048
+    m_Key: 49
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584057681743872
+    m_Key: 50
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584058847760384
+    m_Key: 51
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584059833421824
+    m_Key: 52
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584061041381376
+    m_Key: 53
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584062194814976
+    m_Key: 54
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584063524409344
+    m_Key: 55
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584064455544832
+    m_Key: 56
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584065588006912
+    m_Key: 57
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584066665943040
+    m_Key: 58
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119584067756462080
+    m_Key: 59
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121057715201740800
+    m_Key: 60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121057717156286464
+    m_Key: 61
+    m_Metadata:
+      m_Items: []
+  - m_Id: 121057719219884032
+    m_Key: 62
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133570781403385856
+    m_Key: 81
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147437863408734208
+    m_Key: 83
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 0
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1669492305756

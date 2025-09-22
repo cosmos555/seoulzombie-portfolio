@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ConditionExplain_es
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 5939f1d8b27b30a4c8e0f97ed7e1d4b1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7586037760
+    m_Localized: "Los ataques a larga distancia est\xE1n disponibles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2273256783872
+    m_Localized: Dispara balas que perforan a los enemigos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2526311727104
+    m_Localized: Objeto invocado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2637016186880
+    m_Localized: "Se desmaya al recibir DA\xD1O."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2800568877056
+    m_Localized: Dispara balas que empujan a los enemigos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2973340647424
+    m_Localized: Desmayo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3188156121088
+    m_Localized: Dispara balas que infligen Quemadura.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55318653874966528
+    m_Localized: Provoca al enemigo y aumenta su velocidad.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93120908896092160
+    m_Localized: Dispara con un rifle. (Afectado por la VATQ.)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127881918156607488
+    m_Localized: Aumenta la velocidad de recarga.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - FX
+  - zombie
+  - bullet
+  - background_1
+  - background_2
+  - background_3
+  - Monster
+  - Window
+  - Condition
+  - Minon
+  - Minion
+  - Drop
+  - Pool
+  - Screen
+  - Undefined
+  - LightPopup
+  - TapButton
+  - Active
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - GLOW
+  - obj1
+  - obj2
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 2337130617
+    locked: 0

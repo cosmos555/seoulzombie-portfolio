@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ConditionExplain_zh-hant
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-hant
+  m_SharedData: {fileID: 11400000, guid: 5939f1d8b27b30a4c8e0f97ed7e1d4b1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7586037760
+    m_Localized: "\u6162\u6162\u53EF\u4F7F\u7528\u9060\u7A0B\u653B\u64CA\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2273256783872
+    m_Localized: "\u767C\u5C04\u80FD\u7A7F\u900F\u6575\u4EBA\u7684\u5B50\u5F48\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2526311727104
+    m_Localized: "\u9019\u662F\u53EC\u559A\u7269\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2637016186880
+    m_Localized: "\u53D7\u5230\u50B7\u5BB3\u671F\u9593\u6642\u6688\u7729\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2800568877056
+    m_Localized: "\u767C\u5C04\u80FD\u63A8\u958B\u6575\u4EBA\u7684\u5B50\u5F48\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2973340647424
+    m_Localized: "\u5DF2\u6688\u7729\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3188156121088
+    m_Localized: "\u767C\u5C04\u80FD\u7522\u751F\u71D2\u50B7\u7684\u5B50\u5F48\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 55318653874966528
+    m_Localized: "\u6311\u91C1\u6575\u4EBA\uFF0C\u79FB\u52D5\u901F\u5EA6\u52A0\u5FEB\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93120908896092160
+    m_Localized: "\u6B65\u69CD\u9023\u767C\u5C04\u64CA\u3002\uFF08\u53D7\u653B\u64CA\u901F\u5EA6\u5F71\u97FF\u3002\uFF09"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 127881918156607488
+    m_Localized: "\u88DD\u586B\u901F\u5EA6\u52A0\u5FEB\u3002"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

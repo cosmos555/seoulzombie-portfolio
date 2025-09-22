@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-Shared
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 00f366f0c172da948b568ddb60df14ba
+  m_SerializeEntries:
+  - m_GUID: cb2fffb3cce509d4e9d8318c701d85b8
+    m_Address: Assets/Localization/Table/Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfd0cb87d7e78e7408f9fabeb9702254
+    m_Address: Assets/Localization/Table/ItemName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21e7ab5203406854aa77291de12f08d8
+    m_Address: Assets/Localization/Table/UI Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea6f025ce4bf94f41ab8f1fd316b47b4
+    m_Address: Assets/Localization/Table/MonsterName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8bb4a1396c24256498dd22e923161d93
+    m_Address: Assets/Localization/Table/MapName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2d930d4fb8180643987b649a99122b8
+    m_Address: Assets/Localization/Table/MapGroupName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e44d7b6f3bec3114cb6870ce6dd35654
+    m_Address: Assets/Localization/Table/ActiveName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0c863817e5bfde4aa016918cc819a37
+    m_Address: Assets/Localization/Table/ActiveExplain Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35cf212372806b0479c6e26021a60ab2
+    m_Address: Assets/Localization/Table/ConditionName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5939f1d8b27b30a4c8e0f97ed7e1d4b1
+    m_Address: Assets/Localization/Table/ConditionExplain Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68071822dda91d34ca0f4b15b9b385ec
+    m_Address: Assets/Localization/Table/WealthName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fac109a7b5298f8418acf0835bb0ce31
+    m_Address: Assets/Localization/Table/PetName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c139ba87faba85e4e8c4adda82576da4
+    m_Address: Assets/Localization/Table/Tutorial Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72133070af583b844bf0320bb88521d2
+    m_Address: Assets/Localization/Table/Error Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 640e3cc4d8acd49489badb0d1008d187
+    m_Address: Assets/Localization/Table/PassiveName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5af949f300d2e604f9fb068d51ebd770
+    m_Address: Assets/Localization/Table/SmallExplain Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a355a82ba65c8734bb7e8424f92fb356
+    m_Address: Assets/Localization/Table/Product Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: deaaeff19d6ebd5488ba76fbff73957e
+    m_Address: Assets/Localization/Table/ProductPrice Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6eaf0d311507bc4ea86bf7d725cfa14
+    m_Address: Assets/Localization/Table/ActName Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4349d615f3b837442a14ced8fda7f168
+    m_Address: en_512
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ja
+    - Locale-en
+    - Locale-zh-hant
+    - Locale-es
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbdef9793e543c44abbc77efb17d0d50
+    m_Address: Assets/Localization/Table/Tips Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 6a39cff845d8a8148a9fe8b2e322033c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 25bef9f7528dea1478dda79fcceaffec, type: 2}
+    - {fileID: 11400000, guid: a3edc59a8324a7140aa6ff38c7cd6a95, type: 2}

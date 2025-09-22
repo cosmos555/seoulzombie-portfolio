@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: ActiveName
+  m_EditorClassIdentifier: 
+  m_SharedTableData: {fileID: 11400000, guid: e44d7b6f3bec3114cb6870ce6dd35654, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: 88bfebb1973873844ac6925c483bfca1, type: 2}
+  - {fileID: 11400000, guid: fe0db4109ca04b14fb0e0947d2b2f08b, type: 2}
+  - {fileID: 11400000, guid: 987c48b3c9e37804fa47570b87d9743e, type: 2}
+  - {fileID: 11400000, guid: 34d2b05431b46eb4cb61a96d300b29f2, type: 2}
+  - {fileID: 11400000, guid: 83830764aa605b146bb28d82d08449ee, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

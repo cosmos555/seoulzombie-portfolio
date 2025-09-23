@@ -1,8 +1,10 @@
 # Seoul Zombie Portfolio (서울 좀비 포트폴리오ver)
-
+## 작업 기간 : 2023.01 ~ 2024.01
 > ⚠️ **참고사항**: 이 저장소는 포트폴리오 목적으로 **코드만** 포함되어 있습니다.
 > 게임 플레이 영상은 [여기서 확인하세요](https://www.youtube.com/watch?v=5vo2NKlsClM)
 ## 🎮 프로젝트 개요
+
+
 
 ### 주요 특징
 - **성능**: Object Pooling, 메모리 관리, async/await
